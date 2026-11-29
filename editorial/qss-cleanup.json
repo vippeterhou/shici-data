@@ -1,8 +1,8 @@
 {
   "created": "2026-10-23",
   "expected_unresolved": {
-    "lacuna_records": 1616,
-    "lacuna_occurrences": 6612,
+    "lacuna_records": 1628,
+    "lacuna_occurrences": 6633,
     "lacuna_at_least_25_percent": 131,
     "author_placeholder_records": 0,
     "title_placeholder_records": 139
@@ -549,6 +549,542 @@
         "https://zh.wikisource.org/wiki/宋詩紀事_(四庫全書本)/卷057",
         "https://zh.wikisource.org/wiki/檇李詩繫_(四庫全書本)/卷02"
       ]
+    },
+    {
+      "source_file": "016000.json",
+      "source_index": 287,
+      "paragraph_index": 6,
+      "source_value": ["幾處爐爣炭，何人坐有[H。", "70x]氊。"],
+      "value": "幾處爐爣炭，何人坐有氊。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0102.json"]
+    },
+    {
+      "source_file": "016000.json",
+      "source_index": 382,
+      "paragraph_index": 0,
+      "source_value": "昔年張復之來乘寇亂餘。",
+      "value": "昔年張復之，來乘寇亂餘。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0089.json"]
+    },
+    {
+      "source_file": "017000.json",
+      "source_index": 165,
+      "paragraph_index": 12,
+      "source_value": "螯蛾聞二名久見南人誇。",
+      "value": "螯蛾聞二名，久見南人誇。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0079.json"]
+    },
+    {
+      "source_file": "038000.json",
+      "source_index": 334,
+      "paragraph_index": 22,
+      "source_value": "良辰樂事固可紀，欲寫但愧才弗勝、他年收拾入房策，豈獨佳話口所騰。",
+      "value": ["良辰樂事固可紀，欲寫但愧才弗勝。", "他年收拾入房策，豈獨佳話口所騰。"],
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0019.json"]
+    },
+    {
+      "source_file": "038000.json",
+      "source_index": 594,
+      "paragraph_index": 0,
+      "source_value": "寒食人家事踏青，偶軀羸馬出效坰禽聲喚雨嬌相語，天色和春困不醒。",
+      "value": ["寒食人家事踏青，偶軀羸馬出郊坰。", "禽聲喚雨嬌相語，天色和春困不醒。"],
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0038.json"]
+    },
+    {
+      "source_file": "080000.json",
+      "source_index": 746,
+      "paragraph_index": 4,
+      "source_value": "安仁嗟拙宦蘇晉暫逃禪，日色同悲慘，東風亂紙錢。",
+      "value": ["安仁嗟拙宦，蘇晉暫逃禪。", "日色同悲慘，東風亂紙錢。"],
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0102.json"]
+    },
+    {
+      "source_file": "118000.json",
+      "source_index": 518,
+      "paragraph_index": 36,
+      "source_value": "秋翼困燕雀春苗害蟊螟。",
+      "value": "秋翼困燕雀，春苗害蟊螟。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0118.json"]
+    },
+    {
+      "source_file": "130000.json",
+      "source_index": 292,
+      "paragraph_index": 3,
+      "source_value": "新涼社酒家家熟便，用陽狂了此生。",
+      "value": "新涼社酒家家熟，便用陽狂了此生。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0007.json"]
+    },
+    {
+      "source_file": "182000.json",
+      "source_index": 377,
+      "paragraph_index": 17,
+      "source_value": "請朝廷厲精兵，擇良將。",
+      "value": "請朝廷，厲精兵，擇良將。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0099.json"]
+    },
+    {
+      "source_file": "182000.json",
+      "source_index": 490,
+      "paragraph_index": 1,
+      "source_value": ["數朝相款曲，杯酒接慇。", "懃。"],
+      "value": "數朝相款曲，杯酒接慇懃。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0098.json"]
+    },
+    {
+      "source_file": "182000.json",
+      "source_index": 620,
+      "paragraph_index": 0,
+      "source_value": ["適有椰心席，慇。", "懃持贈君。"],
+      "value": "適有椰心席，慇懃持贈君。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0098.json"]
+    },
+    {
+      "source_file": "238000.json",
+      "source_index": 180,
+      "paragraph_index": 0,
+      "source_value": ["連天大廈莫容身，小向潰湖邊一問津。", "心事說知林郭，姓名誤入府中陳。"],
+      "value": ["連天大廈莫容身，小向湖邊一問津。", "心事說知林下郭，姓名誤入府中陳。"],
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0052.json"]
+    },
+    {
+      "source_file": "049000.json",
+      "source_index": 829,
+      "paragraph_index": 9,
+      "source_value": "弢弓卧甲氣不揚，揮斤欲斵？人亡。",
+      "value": "弢弓卧甲氣不揚，揮斤欲斵獶人亡。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0120.json"]
+    },
+    {
+      "source_file": "049000.json",
+      "source_index": 927,
+      "paragraph_index": 5,
+      "source_value": "山林朝市不同調，公雖高？宜無譏。",
+      "value": "山林朝市不同調，公雖高簡宜無譏。",
+      "evidence": ["https://www.gushiwen.cn/shiwenv_0c17d4f795d4.aspx"]
+    },
+    {
+      "source_file": "050000.json",
+      "source_index": 1,
+      "paragraph_index": 2,
+      "source_value": "清風入窗牖，蚊蚋避衾？木末有勁氣，淅淅如秋初。",
+      "value": ["清風入窗牖，蚊蚋避衾幮。", "木末有勁氣，淅淅如秋初。"],
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0065.json"]
+    },
+    {
+      "source_file": "050000.json",
+      "source_index": 40,
+      "paragraph_index": 9,
+      "source_value": "躋攀脚力盡，更酌以？渌。",
+      "value": "躋攀脚力盡，更酌以醽渌。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0065.json"]
+    },
+    {
+      "source_file": "050000.json",
+      "source_index": 455,
+      "paragraph_index": 1,
+      "source_value": "神兵合？來天上，猛虎逡巡落檻中。",
+      "value": "神兵合沓來天上，猛虎逡巡落檻中。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0065.json"]
+    },
+    {
+      "source_file": "050000.json",
+      "source_index": 730,
+      "paragraph_index": 3,
+      "source_value": "月華？萬頃，誰掉酒船來。",
+      "value": "月華幾萬頃，誰掉酒船來。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0131.json"]
+    },
+    {
+      "source_file": "050000.json",
+      "source_index": 734,
+      "paragraph_index": 2,
+      "source_value": "細柳千門維畫舸，華燈兩岸度鳴？清狂亦有黄冠客，不負仙人載酒船。",
+      "value": ["細柳千門維畫舸，華燈兩岸度鳴弦。", "清狂亦有黄冠客，不負仙人載酒船。"],
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0131.json"]
+    },
+    {
+      "source_file": "050000.json",
+      "source_index": 867,
+      "paragraph_index": 2,
+      "source_value": "闗闗兩喜鵲，如以？来獻。",
+      "value": "闗闗兩喜鵲，如以捷来獻。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0041.json"]
+    },
+    {
+      "source_file": "050000.json",
+      "source_index": 884,
+      "paragraph_index": 9,
+      "source_value": "巨觴？灔巡數勸，惟恐不醉非賓娛。",
+      "value": "巨觴瀲灔巡數勸，惟恐不醉非賓娛。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0041.json"]
+    },
+    {
+      "source_file": "050000.json",
+      "source_index": 887,
+      "paragraph_index": 22,
+      "source_value": "長？爲我意愴惻，吾未振汝良悠哉。",
+      "value": "長噓爲我意愴惻，吾來振汝良悠哉。",
+      "evidence": ["https://www.gushiwen.cn/shiwenv_5581cc3680fa.aspx"]
+    },
+    {
+      "source_file": "076000.json",
+      "source_index": 366,
+      "paragraph_index": 3,
+      "source_value": "曉無探騎？邊檄，願獻君王萬壽觴。",
+      "value": "曉無探騎□邊檄，願獻君王萬壽觴。",
+      "reason": "Preserve an unresolved missing-character marker without treating it as question punctuation."
+    },
+    {
+      "source_file": "081000.json",
+      "source_index": 217,
+      "paragraph_index": 0,
+      "source_value": "？忻得計掩深關，口醭心灰一味閑。",
+      "value": "□忻得計掩深關，口醭心灰一味閑。",
+      "reason": "Preserve an unresolved missing-character marker without treating it as question punctuation."
+    },
+    {
+      "source_file": "081000.json",
+      "source_index": 546,
+      "paragraph_index": 1,
+      "source_value": "古今城？得者？如山。",
+      "value": "古今城郭里，得者住如山。",
+      "evidence": ["https://www.gushiwen.cn/shiwenv_cc441e421015.aspx"]
+    },
+    {
+      "source_file": "081000.json",
+      "source_index": 549,
+      "paragraph_index": 1,
+      "source_value": "柳綠桃紅依舊在，今年不見去年？幸然明似鏡，向用曲如鈎。",
+      "value": ["柳綠桃紅依舊在，今年不見去年人。", "幸然明似鏡，向用曲如鈎。"],
+      "evidence": ["https://www.gushiwen.cn/shiwenv_89a59662c7f7.aspx"]
+    },
+    {
+      "source_file": "081000.json",
+      "source_index": 552,
+      "paragraph_index": 3,
+      "source_value": "知夢裏惺惺者，達磨西來？鞋。",
+      "value": "知夢裏惺惺者，達磨西來□□鞋。",
+      "evidence": ["https://www.gushiwen.cn/shiwenv_12f429c9e6f1.aspx"]
+    },
+    {
+      "source_file": "081000.json",
+      "source_index": 556,
+      "paragraph_index": 0,
+      "source_value": "？宵燈燭鬬熒煌，車馬縱橫徹曉忙。",
+      "value": "元宵燈燭鬬熒煌，車馬縱橫徹曉忙。",
+      "evidence": ["https://www.gushiwen.cn/shiwenv_24fd114ccd44.aspx"]
+    },
+    {
+      "source_file": "081000.json",
+      "source_index": 608,
+      "paragraph_index": 2,
+      "source_value": "更問事如何，合卻？生口。",
+      "value": "更問事如何，合卻□生口。",
+      "evidence": ["https://www.gushiwenku.cn/shiwen/d28fe87/"]
+    },
+    {
+      "source_file": "081000.json",
+      "source_index": 609,
+      "paragraph_index": 0,
+      "source_value": "北斗裏藏身？擬議即差訛。",
+      "value": "北斗裏藏身處，擬議即差訛。",
+      "evidence": ["https://www.gushiwenku.cn/shiwen/d28fe87/"]
+    },
+    {
+      "source_file": "081000.json",
+      "source_index": 615,
+      "paragraph_index": 4,
+      "source_value": "任你傍人惡發，我心終未和同？時開眼對青山，自笑滿頭生白髮。",
+      "value": ["任你傍人惡發，我心終未和同。", "有時開眼對青山，自笑滿頭生白髮。"],
+      "evidence": ["https://www.gushiwen.cn/shiwenv_54cb7f860eff.aspx"]
+    },
+    {
+      "source_file": "081000.json",
+      "source_index": 617,
+      "paragraph_index": 3,
+      "source_value": "茶？壇？火猶在，延壽堂中人又終。",
+      "value": "茶毗壇上火猶在，延壽堂中人又終。",
+      "evidence": ["https://www.gushiwen.cn/shiwenv_fe988d55c59c.aspx"]
+    },
+    {
+      "source_file": "081000.json",
+      "source_index": 617,
+      "paragraph_index": 4,
+      "source_value": "方言？身渾？同一夢中。",
+      "value": "方言□身渾□□，□□□同一夢中。",
+      "evidence": ["https://www.gushiwen.cn/shiwenv_fe988d55c59c.aspx"]
+    },
+    {
+      "source_file": "081000.json",
+      "source_index": 638,
+      "paragraph_index": 3,
+      "source_value": "徒令青史上，永？著英聲。",
+      "value": "徒令青史上，永永著英聲。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0095.json"]
+    },
+    {
+      "source_file": "081000.json",
+      "source_index": 707,
+      "paragraph_index": 1,
+      "source_value": "官閑莫道？遁，看取巖前二老峰。",
+      "value": "官閑莫道□□遁，看取巖前二老峰。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0042.json"]
+    },
+    {
+      "source_file": "081000.json",
+      "source_index": 738,
+      "paragraph_index": 0,
+      "source_value": "？坐笑往來頻，俯仰之間迹已陳。",
+      "value": "行歌坐嘯往來頻，俯仰之間迹已陳。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0067.json"]
+    },
+    {
+      "source_file": "081000.json",
+      "source_index": 791,
+      "paragraph_index": 1,
+      "source_value": "六驘壮騎終？去，九虎将軍亦謾爲。",
+      "value": "六驘壮騎終須去，九虎将軍亦謾爲。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0067.json"]
+    },
+    {
+      "source_file": "081000.json",
+      "source_index": 798,
+      "paragraph_index": 3,
+      "source_value": "人言解牛刀，要使？劇煩。",
+      "value": "人言解牛刀，要使治劇煩。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0067.json"]
+    },
+    {
+      "source_file": "081000.json",
+      "source_index": 799,
+      "paragraph_index": 0,
+      "source_value": "？覺凉風入，軒窗自亦幽。",
+      "value": "覺凉風入，軒窗自亦幽。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0067.json"]
+    },
+    {
+      "source_file": "081000.json",
+      "source_index": 804,
+      "paragraph_index": 1,
+      "source_value": "疾須圖上金城策，一見真？勝百聞。",
+      "value": "疾須圖上金城策，一見真堪勝百聞。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0067.json"]
+    },
+    {
+      "source_file": "081000.json",
+      "source_index": 826,
+      "paragraph_index": 1,
+      "source_value": "未說清樽酬？醉，且欣高枕得安眠。",
+      "value": "未說清樽酬爛醉，且欣高枕得安眠。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0067.json"]
+    },
+    {
+      "source_file": "081000.json",
+      "source_index": 845,
+      "paragraph_index": 1,
+      "source_value": "歸計？甘從短帽，倦塗何止畏奔輪。",
+      "value": "歸計已甘從短帽，倦塗何止畏奔輪。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0067.json"]
+    },
+    {
+      "source_file": "081000.json",
+      "source_index": 853,
+      "paragraph_index": 18,
+      "source_value": "至寶琢寒泓，誰？撫遺玩。",
+      "value": "至寶琢寒泓，誰能撫遺玩。",
+      "evidence": ["https://www.gushiwen.cn/shiwenv_92137a31a7fd.aspx"]
+    },
+    {
+      "source_file": "081000.json",
+      "source_index": 974,
+      "paragraph_index": 0,
+      "source_value": "？令台獄？羣花，名圃初成將相家。",
+      "value": "令台獄□□羣花，名圃初成將相家。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0018.json"]
+    },
+    {
+      "source_file": "123000.json",
+      "source_index": 390,
+      "paragraph_index": 0,
+      "source_value": "聞得荼？語牡丹，蜂回蝶散恨春殘。",
+      "value": "聞得荼□語牡丹，蜂回蝶散恨春殘。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0105.json"]
+    },
+    {
+      "source_file": "123000.json",
+      "source_index": 707,
+      "paragraph_index": 3,
+      "source_value": "見說潢池毀多？新來歸去事耕桑。",
+      "value": ["見說潢池毀多□。", "新來歸去事耕桑。"],
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0105.json"]
+    },
+    {
+      "source_file": "228000.json",
+      "source_index": 41,
+      "paragraph_index": 1,
+      "source_value": "曾對集英瞻衮冕，孤臣灑？立東風。",
+      "value": "曾對集英瞻衮冕，孤臣灑淚立東風。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0029.json"]
+    },
+    {
+      "source_file": "237000.json",
+      "source_index": 351,
+      "paragraph_index": 2,
+      "source_value": "公？春草盛，野市臘醅輕。",
+      "value": "公廳春草盛，野市臘醅輕。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0143.json"]
+    },
+    {
+      "source_file": "237000.json",
+      "source_index": 386,
+      "paragraph_index": 2,
+      "source_value": "到？茶商期又失，懐家蓴客眼添昏。",
+      "value": "到岸茶商期又失，懐家蓴客眼添昏。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0143.json"]
+    },
+    {
+      "source_file": "237000.json",
+      "source_index": 417,
+      "paragraph_index": 0,
+      "source_value": "蟄龍潜介入寒？極目滄江浪不生。",
+      "value": "蟄龍潜介入寒泓，極目滄江浪不生。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0144.json"]
+    },
+    {
+      "source_file": "237000.json",
+      "source_index": 488,
+      "paragraph_index": 2,
+      "source_value": "未晚？聲先傍岸，乍晴江色逺侵門。",
+      "value": "未晚櫓聲先傍岸，乍晴江色逺侵門。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0143.json"]
+    },
+    {
+      "source_file": "237000.json",
+      "source_index": 631,
+      "paragraph_index": 1,
+      "source_value": "海？三登歌化日，湖山一覽醉春風。",
+      "value": "海宇三登歌化日，湖山一覽醉春風。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0143.json"]
+    },
+    {
+      "source_file": "237000.json",
+      "source_index": 634,
+      "paragraph_index": 1,
+      "source_value": "龍？先皇三字在，燕居舊尹一清非。",
+      "value": "龍護先皇三字在，燕居舊尹一清非。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0143.json"]
+    },
+    {
+      "source_file": "237000.json",
+      "source_index": 757,
+      "paragraph_index": 2,
+      "source_value": "紅澡暮零籬？上，翠深涼過屋山頭。",
+      "value": "紅澡暮零籬□上，翠深涼過屋山頭。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0143.json"]
+    },
+    {
+      "source_file": "237000.json",
+      "source_index": 778,
+      "paragraph_index": 2,
+      "source_value": "罔使蒸？食氣，祇堪當肉潤吟腸。",
+      "value": "罔使蒸□□食氣，祇堪當肉潤吟腸。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0143.json"]
+    },
+    {
+      "source_file": "237000.json",
+      "source_index": 952,
+      "paragraph_index": 2,
+      "source_value": "平生？偃蹇，今逐梁君鴻。",
+      "value": "平生幾偃蹇，今逐梁君鴻。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0057.json"]
+    },
+    {
+      "source_file": "238000.json",
+      "source_index": 618,
+      "paragraph_index": 1,
+      "source_value": "莫把中興？前代，會須重見太平時。",
+      "value": "莫把中興□前代，會須重見太平時。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0074.json"]
+    },
+    {
+      "source_file": "238000.json",
+      "source_index": 739,
+      "paragraph_index": 1,
+      "source_value": "湊入？橋成一畫，楊花吹雪糝吟鬚。",
+      "value": "湊入灞橋成一畫，楊花吹雪糝吟鬚。",
+      "evidence": ["https://meirishici.com/poetry/zPFe"]
+    },
+    {
+      "source_file": "076000.json",
+      "source_index": 160,
+      "paragraph_index": 3,
+      "source_value": "遠壑夕陽殘雨後，作數抹夕陽殘雨外一番飛絮滿江城。",
+      "value": "遠壑夕陽殘雨後，一番飛絮滿江城。",
+      "evidence": ["https://www.gushiwen.cn/shiwenv_32d6d2574b64.aspx"]
+    },
+    {
+      "source_file": "079000.json",
+      "source_index": 201,
+      "paragraph_index": 2,
+      "source_value": "一日三百部，日輪猶未昃見者總生疑，我自心堅實。",
+      "value": ["一日三百部，日輪猶未昃。", "見者總生疑，我自心堅實。"],
+      "evidence": ["https://www.gushiwenku.cn/shiwen/aee9fd8/"]
+    },
+    {
+      "source_file": "090000.json",
+      "source_index": 766,
+      "paragraph_index": 10,
+      "source_value": "咄！。",
+      "value": "咄！",
+      "reason": "Remove a duplicated terminal full stop after an exclamation mark."
+    },
+    {
+      "source_file": "098000.json",
+      "source_index": 635,
+      "paragraph_index": 1,
+      "source_value": "咄！。",
+      "value": "咄！",
+      "reason": "Remove a duplicated terminal full stop after an exclamation mark."
+    },
+    {
+      "source_file": "107000.json",
+      "source_index": 57,
+      "paragraph_index": 7,
+      "source_value": "咦！。",
+      "value": "咦！",
+      "reason": "Remove a duplicated terminal full stop after an exclamation mark."
+    },
+    {
+      "source_file": "119000.json",
+      "source_index": 81,
+      "paragraph_index": 9,
+      "source_value": "今年丁大侵破甑塵可掬。",
+      "value": "今年丁大侵，破甑塵可掬。",
+      "evidence": ["https://baike.baidu.com/item/%E5%AE%B6%E9%A3%9F%E9%81%87%E6%AD%89%E6%9C%89%E9%A3%AF%E4%B8%8D%E8%B6%B3%E4%B9%8B%E6%86%82%E5%A6%BB%E5%AD%A5%E7%9B%B8%E5%8B%89%E4%B8%80%E4%BB%A5%E5%9B%BA%E7%AA%AE%E5%9B%A0%E9%8C%84%E5%85%B6%E8%AA%9E/23580676"]
+    },
+    {
+      "source_file": "129000.json",
+      "source_index": 442,
+      "paragraph_index": 0,
+      "source_value": "莫嘆澗谷本卷七作恨人間苦不諧，清時有味是歸来。",
+      "value": "莫嘆人間苦不諧，清時有味是歸来。",
+      "evidence": ["https://www.gushiwen.cn/shiwenv_38c81cdc516e.aspx"]
+    },
+    {
+      "source_file": "129000.json",
+      "source_index": 442,
+      "paragraph_index": 1,
+      "source_value": "己因積毁成高臥，更借陽狂護散才。",
+      "value": "已因積毁成高臥，更借陽狂護散才。",
+      "evidence": ["https://www.gushiwen.cn/shiwenv_38c81cdc516e.aspx"]
+    },
+    {
+      "source_file": "249000.json",
+      "source_index": 589,
+      "paragraph_index": 5,
+      "source_value": "張公十策未風雲，周家六典姑泉石此與淵明亦何似，似處難將語凡客。",
+      "value": ["張公十策未風雲，周家六典姑泉石。", "此與淵明亦何似，似處難將語凡客。"],
+      "evidence": ["https://www.gushiwenku.cn/shiwen/9b68a86/"]
     }
   ],
   "paragraph_removals": [
@@ -599,11 +1135,35 @@
       "reason": "Remove an empty trailing paragraph from the upstream record."
     },
     {
+      "source_file": "125000.json",
+      "source_index": 194,
+      "paragraph_index": 1,
+      "source_value": "《誠齋集》卷一一四《詩話》ff。",
+      "evidence": ["https://www.kekeshici.com/niandaishici/songshijp/237298.html"],
+      "reason": "Remove a trailing bibliographic source note with a Latin-letter OCR artifact after the complete fragment."
+    },
+    {
       "source_file": "229000.json",
       "source_index": 496,
       "paragraph_index": 5,
       "source_value": "",
       "reason": "Remove an empty trailing paragraph from the upstream record."
+    },
+    {
+      "source_file": "237000.json",
+      "source_index": 31,
+      "paragraph_index": 1,
+      "source_value": "《癸辛雜識》續集卷上ff。",
+      "evidence": ["https://www.shidianguji.com/mid-page/7666203878942539786"],
+      "reason": "Remove a trailing bibliographic source note with a Latin-letter OCR artifact after the complete couplet."
+    },
+    {
+      "source_file": "068000.json",
+      "source_index": 898,
+      "paragraph_index": 2,
+      "source_value": "元陳世隆《宋詩拾遺》卷七。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0040.json"],
+      "reason": "Remove a trailing bibliographic source note after the complete poem."
     }
   ],
   "record_removals": [

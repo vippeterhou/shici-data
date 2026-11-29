@@ -292,6 +292,8 @@ def test_qss_unusual_sentence_lengths_retain_witnessed_boundaries(
         ("036000.json", "偈八首  其五", "”。"),
         ("037000.json", "贈子瞻  其一", "”。"),
         ("044000.json", "送筍芍藥與公擇二首  其一", "”。"),
+        ("125000.json", "句  其一", "《誠齋集》卷一一四《詩話》ff。"),
+        ("237000.json", "句  其一", "《癸辛雜識》續集卷上ff。"),
     ],
 )
 def test_qss_poems_exclude_trailing_source_artifacts(

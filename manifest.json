@@ -2,9 +2,9 @@
   "corpora": {
     "hwlcs": {
       "asset": "hwlcs.jsonl.gz",
-      "compressed_bytes": 297610,
+      "compressed_bytes": 297589,
       "poem_count": 1554,
-      "sha256": "b9da59c158d6d8f4b413345e6831669549ac825e7df57271d8e47a7306fea3de"
+      "sha256": "4e537a06dcd47417a61e4b1e8fc7b888d3c3c4d77e33f274ca91527318a48210"
     },
     "qsc": {
       "asset": "qsc.jsonl.gz",
@@ -14,15 +14,15 @@
     },
     "qss": {
       "asset": "qss.jsonl.gz",
-      "compressed_bytes": 43377890,
+      "compressed_bytes": 43377184,
       "poem_count": 254017,
-      "sha256": "befa9603143b5eaf75dcc3759eed0525f4e16f24ceb399d4c47169ad21037d65"
+      "sha256": "8a881b06078b307cadd85f4d4b844d50e4e763f568b4b5eb7e3d1dbec04b6e8b"
     },
     "qts": {
       "asset": "qts.jsonl.gz",
-      "compressed_bytes": 8388900,
-      "poem_count": 47605,
-      "sha256": "8b9865c6c7af6fad62862df3c99f95c32f4c2994291a274835198faa829b104b"
+      "compressed_bytes": 8403862,
+      "poem_count": 47609,
+      "sha256": "4da1812eb52828fb54cd5b5184d686044a2de15bb57ae94165b8b1603aa6cdcd"
     },
     "sc300": {
       "asset": "sc300.jsonl.gz",
@@ -55,8 +55,8 @@
       "sha256": "0212033203729e7fcfced71321ee0c7ee249e5dec1a82ce42ff3f12813ce4a12"
     }
   },
-  "generated_at": "2026-11-14T17:14:55.033940+00:00",
+  "generated_at": "2026-11-29T15:36:00.005659+00:00",
   "schema_version": 5,
-  "total_poems": 325100,
+  "total_poems": 325104,
   "version": "v3.3.0"
 }

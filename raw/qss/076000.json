@@ -2406,12 +2406,12 @@
       "與公靈鷲曾聽法，游戲人間知幾生。",
       "夏口甕中藏畫像，孤山月下認歌聲。",
       "翳消已覺華無蒂，鑛盡今知珠自明。",
-      "遠壑夕陽殘雨後，作數抹夕陽殘雨外一番飛絮滿江城。"
+      "遠壑夕陽殘雨後，一番飛絮滿江城。"
     ],
     "format": {
       "sentence_count": 8,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 15],
-      "uniform_sentence_length": null
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {
@@ -5496,12 +5496,12 @@
       "聞道長沙賢太守，漆瞳玉頬照衡湘。",
       "訟庭散後賓朋集，民瘼蘇来禮樂昌。",
       "且展綺筵陪勝餞，何須檀板閙紅籹。",
-      "曉無探騎？邊檄，願獻君王萬壽觴。"
+      "曉無探騎□邊檄，願獻君王萬壽觴。"
     ],
     "format": {
-      "sentence_count": 9,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 4, 2, 7],
-      "uniform_sentence_length": null
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {

@@ -270,6 +270,27 @@
       "timestamp": "2025-11-30T10:33:49Z",
       "url": "https://zh.wikisource.org/w/index.php?oldid=2626732",
       "sha256": "ed0791933381549b2e248fe0f6a0328c1e2b282e0a02ee6a994bfd5c4259613e"
+    },
+    {
+      "title": "袁太尉從駕",
+      "revision": 2325694,
+      "timestamp": "2023-10-25T04:47:37Z",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2325694",
+      "sha256": "b1adb69dd632eb005c693cfc0ac8f3c5d0c69eb540950bdff5d4c0eb83ee0d4d"
+    },
+    {
+      "title": "謝臨川遊山",
+      "revision": 2326105,
+      "timestamp": "2023-10-25T05:06:57Z",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2326105",
+      "sha256": "ff45373d2a5ad81b65bac95831fc69a222fb81f0af039d84d8a32779335fd297"
+    },
+    {
+      "title": "陶徵君田居",
+      "revision": 2326106,
+      "timestamp": "2023-10-25T05:07:00Z",
+      "url": "https://zh.wikisource.org/w/index.php?oldid=2326106",
+      "sha256": "740af93fb84f02af97d9d7d805c1e154a7747d78ce21b04e8fd88485b8b8795c"
     }
   ],
   "corrections": [
@@ -1106,6 +1127,161 @@
             5,
             5
           ],
+          "uniform_sentence_length": 5
+        }
+      }
+    },
+    {
+      "source_record": 1413,
+      "source_id": "hwlcs:e7f4604ed478f66d",
+      "reason": "Restore the missing sentence boundary after 路闇光已夕 and correct the final phrase from 王益 to 三益. The pinned Wikisource witness presents fourteen regular five-character lines.",
+      "evidence": [
+        "https://zh.wikisource.org/w/index.php?oldid=2326106"
+      ],
+      "before": {
+        "title": "杂体诗三十首·陶征君潜田居",
+        "author": "江淹",
+        "paragraphs": [
+          "种苗在东皋。苗生满阡陌。",
+          "虽有荷锄倦。浊酒聊自适。",
+          "日暮巾柴车。路闇光已夕归人望烟火。",
+          "稚子候檐隙。问君亦何为。",
+          "百年会有役。但愿桑麻成。",
+          "蚕月得纺绩。素心正如此。开径望王益。"
+        ],
+        "format": {
+          "sentence_count": 13,
+          "sentence_lengths": [5, 5, 5, 5, 5, 10, 5, 5, 5, 5, 5, 5, 5],
+          "uniform_sentence_length": null
+        }
+      },
+      "after": {
+        "title": "杂体诗三十首·陶征君潜田居",
+        "author": "江淹",
+        "paragraphs": [
+          "种苗在东皋。苗生满阡陌。",
+          "虽有荷锄倦。浊酒聊自适。",
+          "日暮巾柴车。路闇光已夕。",
+          "归人望烟火。稚子候檐隙。",
+          "问君亦何为。百年会有役。",
+          "但愿桑麻成。蚕月得纺绩。",
+          "素心正如此。开径望三益。"
+        ],
+        "format": {
+          "sentence_count": 14,
+          "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5],
+          "uniform_sentence_length": 5
+        }
+      }
+    },
+    {
+      "source_record": 1414,
+      "source_id": "hwlcs:18aa45b49512c5a9",
+      "reason": "Restore the missing sentence boundary after 幸遊建德鄉 and remove the duplicated 鼯 in 朝見鼯鼠逝. The pinned Wikisource witness presents twenty-eight regular five-character lines.",
+      "evidence": [
+        "https://zh.wikisource.org/w/index.php?oldid=2326105"
+      ],
+      "before": {
+        "title": "杂体诗三十首·谢临川灵运游山",
+        "author": "江淹",
+        "paragraphs": [
+          "江海经邅回。山峤备盈缺。",
+          "灵境信淹留。赏心非徒设。",
+          "平明登云峰。杳与庐霍绝。",
+          "碧障长周流。金潭恒澄彻。",
+          "洞林带晨霞。石壁映初晰。",
+          "乳窦既滴沥。丹井复寥深。",
+          "嵓崿转奇秀。崟岑还相蔽。",
+          "赤玉隐瑶溪。云锦被沙汭。",
+          "夜闻猩猩啼。朝见鼯鼯鼠逝。",
+          "南中气候暖。朱华凌白雪。",
+          "幸游建德乡观奇经禹穴。",
+          "身名竟谁辨。国史终磨灭。",
+          "且泛桂水潮。映月游海澨。",
+          "摄生贵处顺。将为智者说。"
+        ],
+        "format": {
+          "sentence_count": 27,
+          "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 6, 5, 5, 10, 5, 5, 5, 5, 5, 5],
+          "uniform_sentence_length": null
+        }
+      },
+      "after": {
+        "title": "杂体诗三十首·谢临川灵运游山",
+        "author": "江淹",
+        "paragraphs": [
+          "江海经邅回。山峤备盈缺。",
+          "灵境信淹留。赏心非徒设。",
+          "平明登云峰。杳与庐霍绝。",
+          "碧障长周流。金潭恒澄彻。",
+          "洞林带晨霞。石壁映初晰。",
+          "乳窦既滴沥。丹井复寥深。",
+          "嵓崿转奇秀。崟岑还相蔽。",
+          "赤玉隐瑶溪。云锦被沙汭。",
+          "夜闻猩猩啼。朝见鼯鼠逝。",
+          "南中气候暖。朱华凌白雪。",
+          "幸游建德乡。观奇经禹穴。",
+          "身名竟谁辨。国史终磨灭。",
+          "且泛桂水潮。映月游海澨。",
+          "摄生贵处顺。将为智者说。"
+        ],
+        "format": {
+          "sentence_count": 28,
+          "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5],
+          "uniform_sentence_length": 5
+        }
+      }
+    },
+    {
+      "source_record": 1418,
+      "source_id": "hwlcs:6c0a22baa9e434c6",
+      "reason": "Restore the missing sentence boundary after 恭潔由明祀. The pinned Wikisource witness presents twenty-four regular five-character lines.",
+      "evidence": [
+        "https://zh.wikisource.org/w/index.php?oldid=2325694"
+      ],
+      "before": {
+        "title": "杂体诗三十首·袁太尉淑从驾",
+        "author": "江淹",
+        "paragraphs": [
+          "宫庙礼哀敬。枌邑道严玄。",
+          "恭洁由明祀肃驾在祈年。",
+          "诏徒登季月。戒凤藻行川。",
+          "云斾象汉徙。宸网拟星悬。",
+          "朱棹丽寒渚。金鑁映秋山。",
+          "羽卫蔼流景。彩吹震沉渊。",
+          "辨诗测京国。履籍鉴都鄽。",
+          "氓谣响玉律。邑颂被丹弦。",
+          "文轸薄桂海。声教烛冰天。",
+          "和惠颁上笏。恩渥浃下筵。",
+          "幸侍观洛后。岂慕巡河前。",
+          "服义方无沬。展歌殊未宣。"
+        ],
+        "format": {
+          "sentence_count": 23,
+          "sentence_lengths": [5, 5, 10, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5],
+          "uniform_sentence_length": null
+        }
+      },
+      "after": {
+        "title": "杂体诗三十首·袁太尉淑从驾",
+        "author": "江淹",
+        "paragraphs": [
+          "宫庙礼哀敬。枌邑道严玄。",
+          "恭洁由明祀。肃驾在祈年。",
+          "诏徒登季月。戒凤藻行川。",
+          "云斾象汉徙。宸网拟星悬。",
+          "朱棹丽寒渚。金鑁映秋山。",
+          "羽卫蔼流景。彩吹震沉渊。",
+          "辨诗测京国。履籍鉴都鄽。",
+          "氓谣响玉律。邑颂被丹弦。",
+          "文轸薄桂海。声教烛冰天。",
+          "和惠颁上笏。恩渥浃下筵。",
+          "幸侍观洛后。岂慕巡河前。",
+          "服义方无沬。展歌殊未宣。"
+        ],
+        "format": {
+          "sentence_count": 24,
+          "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5],
           "uniform_sentence_length": 5
         }
       }

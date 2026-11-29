@@ -5806,15 +5806,15 @@
     "title": "寄景盧時往豫章",
     "author": "洪适",
     "paragraphs": [
-      "聞得荼？語牡丹，蜂回蝶散恨春殘。",
+      "聞得荼□語牡丹，蜂回蝶散恨春殘。",
       "西山拄笏晨光爽，北海空尊夜漏寒。",
       "徐孺堂中同下榻，滕王閣外久憑欄。",
       "歸來已失蘭亭集，照眼榴花待細看。"
     ],
     "format": {
-      "sentence_count": 9,
-      "sentence_lengths": [3, 3, 7, 7, 7, 7, 7, 7, 7],
-      "uniform_sentence_length": null
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {
@@ -10118,12 +10118,13 @@
       "元戎膚使憩胡牀，寓目舟師夏日長。",
       "捷比黄頭能輯濯，勇於長鬣取餘皇。",
       "水中劍影蛟龍避，帳下兵威狐兔藏。",
-      "見說潢池毀多？新來歸去事耕桑。"
+      "見說潢池毀多□。",
+      "新來歸去事耕桑。"
     ],
     "format": {
       "sentence_count": 8,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 6, 7],
-      "uniform_sentence_length": null
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {

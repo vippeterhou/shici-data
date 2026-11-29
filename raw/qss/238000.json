@@ -2392,15 +2392,15 @@
     "title": "孺子亭",
     "author": "宗必經",
     "paragraphs": [
-      "連天大廈莫容身，小向潰湖邊一問津。",
-      "心事說知林郭，姓名誤入府中陳。",
+      "連天大廈莫容身，小向湖邊一問津。",
+      "心事說知林下郭，姓名誤入府中陳。",
       "半篙綠水三間屋，一榻清風百世人。",
       "只有青青堤上柳，至今猶是漢時春。"
     ],
     "format": {
       "sentence_count": 8,
-      "sentence_lengths": [7, 8, 6, 7, 7, 7, 7, 7],
-      "uniform_sentence_length": null
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {
@@ -8383,12 +8383,12 @@
     "author": "戴煜",
     "paragraphs": [
       "斷崖文字是唐碑，無限名賢贊頌詩。",
-      "莫把中興？前代，會須重見太平時。"
+      "莫把中興□前代，會須重見太平時。"
     ],
     "format": {
-      "sentence_count": 5,
-      "sentence_lengths": [7, 7, 4, 2, 7],
-      "uniform_sentence_length": null
+      "sentence_count": 4,
+      "sentence_lengths": [7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {
@@ -10174,12 +10174,12 @@
     "author": "吳龍翰",
     "paragraphs": [
       "江天日暖竹爲輿，獵獵春風載此臞。",
-      "湊入？橋成一畫，楊花吹雪糝吟鬚。"
+      "湊入灞橋成一畫，楊花吹雪糝吟鬚。"
     ],
     "format": {
-      "sentence_count": 5,
-      "sentence_lengths": [7, 7, 2, 4, 7],
-      "uniform_sentence_length": null
+      "sentence_count": 4,
+      "sentence_lengths": [7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {

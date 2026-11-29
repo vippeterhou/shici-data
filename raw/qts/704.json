@@ -856,13 +856,13 @@
     "title": "寄少常盧同年",
     "author": "黃滔",
     "paragraphs": [
-      "官拜少常休，青緺換鹿裘狂歌離樂府，醉夢到瀛洲。",
+      "官拜少常休，青緺換鹿裘。狂歌離樂府，醉夢到瀛洲。",
       "古器岩耕得，神方客謎留。清溪莫沈釣，王者或畋遊。"
     ],
     "format": {
-      "sentence_count": 7,
-      "sentence_lengths": [5, 10, 5, 5, 5, 5, 5],
-      "uniform_sentence_length": null
+      "sentence_count": 8,
+      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5],
+      "uniform_sentence_length": 5
     }
   },
   {

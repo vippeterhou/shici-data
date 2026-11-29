@@ -4481,12 +4481,12 @@
       "小院回廊夕照明，放翁夜坐一笻横。",
       "銅匜暖徹香初過，鐵杵聲清藥欲成。",
       "世事熟看無一可，古人不作與誰評。",
-      "新涼社酒家家熟便，用陽狂了此生。"
+      "新涼社酒家家熟，便用陽狂了此生。"
     ],
     "format": {
       "sentence_count": 8,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 8, 6],
-      "uniform_sentence_length": null
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {

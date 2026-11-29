@@ -2991,13 +2991,12 @@
     "title": "句  其一",
     "author": "蕭德藻",
     "paragraphs": [
-      "信脚到太古。",
-      "《誠齋集》卷一一四《詩話》ff。"
+      "信脚到太古。"
     ],
     "format": {
-      "sentence_count": 2,
-      "sentence_lengths": [5, 9],
-      "uniform_sentence_length": null
+      "sentence_count": 1,
+      "sentence_lengths": [5],
+      "uniform_sentence_length": 5
     }
   },
   {

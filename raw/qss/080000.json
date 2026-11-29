@@ -11130,12 +11130,13 @@
       "有洞尋青翼，無僧結白蓮。",
       "雨添蛙一部，暖足柳三眠。",
       "綠髪便花朵，慳腸怯酒船。",
-      "安仁嗟拙宦蘇晉暫逃禪，日色同悲慘，東風亂紙錢。"
+      "安仁嗟拙宦，蘇晉暫逃禪。",
+      "日色同悲慘，東風亂紙錢。"
     ],
     "format": {
-      "sentence_count": 11,
-      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5, 10, 5, 5],
-      "uniform_sentence_length": null
+      "sentence_count": 12,
+      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5],
+      "uniform_sentence_length": 5
     }
   },
   {

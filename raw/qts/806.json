@@ -1447,12 +1447,12 @@
     "author": "寒山",
     "paragraphs": [
       "變化計無窮，生死竟不止。三途鳥雀身，五嶽龍魚已。",
-      "世濁作𦎔羺時清為騄耳。前回是富兒，今度成貧士。"
+      "世濁作𦎔羺，時清為騄耳。前回是富兒，今度成貧士。"
     ],
     "format": {
-      "sentence_count": 7,
-      "sentence_lengths": [5, 5, 5, 5, 10, 5, 5],
-      "uniform_sentence_length": null
+      "sentence_count": 8,
+      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5],
+      "uniform_sentence_length": 5
     }
   },
   {
