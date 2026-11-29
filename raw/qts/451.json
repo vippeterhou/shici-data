@@ -122,12 +122,12 @@
     "author": "白居易",
     "paragraphs": [
       "年來私自問，何故不歸京。佩玉腰無力，看花眼不明。",
-      "老慵難發遣，春病易滋生。賴有彈琴女，時時聽一聲。主"
+      "老慵難發遣，春病易滋生。賴有彈琴女，時時聽一聲。"
     ],
     "format": {
-      "sentence_count": 9,
-      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5, 1],
-      "uniform_sentence_length": null
+      "sentence_count": 8,
+      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5],
+      "uniform_sentence_length": 5
     }
   },
   {
@@ -135,12 +135,12 @@
     "author": "白居易",
     "paragraphs": [
       "一樹紅桃亞拂池，竹遮松蔭晚開時。非因斜日無由見，不是閒人豈得知。寒地生材遺校易，貧家養女嫁常遲。",
-      "春深欲落誰憐惜，白侍郎來折一枝。主"
+      "春深欲落誰憐惜，白侍郎來折一枝。"
     ],
     "format": {
-      "sentence_count": 9,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7, 1],
-      "uniform_sentence_length": null
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {
@@ -243,12 +243,12 @@
     "author": "白居易",
     "paragraphs": [
       "老眼花前暗，春衣雨後寒。舊詩多忘卻，新酒且嘗看。",
-      "拙定於身穩，慵應趁伴難。漸銷名利想，無夢到長安。主"
+      "拙定於身穩，慵應趁伴難。漸銷名利想，無夢到長安。"
     ],
     "format": {
-      "sentence_count": 9,
-      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5, 1],
-      "uniform_sentence_length": null
+      "sentence_count": 8,
+      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5],
+      "uniform_sentence_length": 5
     }
   },
   {
@@ -282,12 +282,12 @@
     "author": "白居易",
     "paragraphs": [
       "閒遊來早晚，已得一周年。嵩洛供雲水，朝廷乞俸錢。",
-      "長歌時獨酌，飽食後安眠。聞道山榴發，明朝向玉泉。主"
+      "長歌時獨酌，飽食後安眠。聞道山榴發，明朝向玉泉。"
     ],
     "format": {
-      "sentence_count": 9,
-      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5, 1],
-      "uniform_sentence_length": null
+      "sentence_count": 8,
+      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5],
+      "uniform_sentence_length": 5
     }
   },
   {
@@ -321,12 +321,12 @@
     "author": "白居易",
     "paragraphs": [
       "頭痛汗盈巾，連宵複達晨。不堪逢苦熱，猶賴是閒人。",
-      "朝客應煩倦，農夫更苦辛。始慚當此日，得作自由身。主"
+      "朝客應煩倦，農夫更苦辛。始慚當此日，得作自由身。"
     ],
     "format": {
-      "sentence_count": 9,
-      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5, 1],
-      "uniform_sentence_length": null
+      "sentence_count": 8,
+      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5],
+      "uniform_sentence_length": 5
     }
   },
   {
@@ -413,12 +413,12 @@
     "paragraphs": [
       "旌鉞從櫜鞬，賓僚禮數全。夔龍來要地，鵷鷺下遼天。",
       "赭汗騎驕馬，青娥舞醉仙。合成江上作，散到洛中傳。",
-      "陋巷能無酒，貧池亦有船。春裝秋未寄，謾道有閒錢。主"
+      "陋巷能無酒，貧池亦有船。春裝秋未寄，謾道有閒錢。"
     ],
     "format": {
-      "sentence_count": 13,
-      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 1],
-      "uniform_sentence_length": null
+      "sentence_count": 12,
+      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5],
+      "uniform_sentence_length": 5
     }
   },
   {
@@ -569,12 +569,12 @@
     "author": "白居易",
     "paragraphs": [
       "怕寒放懶日高臥，臨老誰言牽率身。夾幕繞房深似洞，重裀襯枕暖於春，小青衣動桃根起，嫩綠醅浮竹葉新。",
-      "未裹頭前傾一醆，何如沖雪趁朝人。主"
+      "未裹頭前傾一醆，何如沖雪趁朝人。"
     ],
     "format": {
-      "sentence_count": 9,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7, 1],
-      "uniform_sentence_length": null
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {
@@ -713,12 +713,12 @@
     "author": "白居易",
     "paragraphs": [
       "笙歌旖旎曲終頭，轉作離聲滿坐愁。箏怨朱弦從此斷，燭啼紅淚為誰流。夜長似歲歡宜盡，醉未如泥飲莫休。",
-      "何況雞鳴即須別，門前風雨冷修修。主"
+      "何況雞鳴即須別，門前風雨冷修修。"
     ],
     "format": {
-      "sentence_count": 9,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7, 1],
-      "uniform_sentence_length": null
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {
@@ -857,13 +857,13 @@
     "title": "府中夜賞",
     "author": "白居易",
     "paragraphs": [
-      "櫻桃廳院春偏好，石井欄堂夜更幽。白粉牆頭花半出，閑留賓客嘗新酒，醉領笙歌上小舟。",
-      "舞袖飄颻棹容與，忽疑身是夢中游。主"
+      "櫻桃廳院春偏好，石井欄堂夜更幽。白粉牆頭花半出，緋紗燭下水平流。閑留賓客嘗新酒，醉領笙歌上小舟。",
+      "舞袖飄颻棹容與，忽疑身是夢中游。"
     ],
     "format": {
       "sentence_count": 8,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 1],
-      "uniform_sentence_length": null
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {
@@ -929,12 +929,12 @@
     "author": "白居易",
     "paragraphs": [
       "香火多相對，葷腥久不嘗。黃耆數匙粥，赤箭一甌湯。",
-      "厚俸將何用，閒居不可忘。明年官滿後，擬買雪堆莊。主"
+      "厚俸將何用，閒居不可忘。明年官滿後，擬買雪堆莊。"
     ],
     "format": {
-      "sentence_count": 9,
-      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5, 1],
-      "uniform_sentence_length": null
+      "sentence_count": 8,
+      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5],
+      "uniform_sentence_length": 5
     }
   },
   {
@@ -942,12 +942,12 @@
     "author": "白居易",
     "paragraphs": [
       "喜逢二室游仙子，厭作三川守土臣。舉手摩挲潭上石，開襟鬥藪府中塵。他日終為獨往客，今朝未是自由身。",
-      "若言尹是嵩山主，三十六峰應笑人。主"
+      "若言尹是嵩山主，三十六峰應笑人。"
     ],
     "format": {
-      "sentence_count": 9,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7, 1],
-      "uniform_sentence_length": null
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {
@@ -955,12 +955,12 @@
     "author": "白居易",
     "paragraphs": [
       "家池動作經旬別，松竹琴魚好在無。樹暗小巢藏巧婦，渠荒新葉長慈姑。不因車馬時時到，豈覺林園日日蕪。",
-      "猶喜春深公事少，每來花下得踟躕。主"
+      "猶喜春深公事少，每來花下得踟躕。"
     ],
     "format": {
-      "sentence_count": 9,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7, 1],
-      "uniform_sentence_length": null
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {
@@ -969,12 +969,12 @@
     "paragraphs": [
       "六十河南尹，前途足可知。老應無處避，病不與人期。",
       "幸遇芳菲日，猶當強健時。萬金何假藉，一醆莫推辭。",
-      "流水光陰急，浮雲富貴遲。人間若無酒，盡合鬢成絲。主"
+      "流水光陰急，浮雲富貴遲。人間若無酒，盡合鬢成絲。"
     ],
     "format": {
-      "sentence_count": 13,
-      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 1],
-      "uniform_sentence_length": null
+      "sentence_count": 12,
+      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5],
+      "uniform_sentence_length": 5
     }
   },
   {
@@ -1244,12 +1244,12 @@
     "author": "白居易",
     "paragraphs": [
       "漏傳初五點，雞報第三聲。帳下從容起，窗間曨昒明。",
-      "照書燈未滅，暖酒火重生。理曲弦歌動，先聞唱渭城。主"
+      "照書燈未滅，暖酒火重生。理曲弦歌動，先聞唱渭城。"
     ],
     "format": {
-      "sentence_count": 9,
-      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5, 1],
-      "uniform_sentence_length": null
+      "sentence_count": 8,
+      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5],
+      "uniform_sentence_length": 5
     }
   },
   {

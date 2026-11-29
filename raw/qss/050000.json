@@ -11203,15 +11203,15 @@
     "title": "和馬粹老四明雜詩聊紀里俗耳十首  其六",
     "author": "舒亶",
     "paragraphs": [
-      "歲熟禾論{禾/朿}，人歸夜擊鐘。",
+      "歲熟禾論𥟈，人歸夜擊鐘。",
       "金澄沙底水，龍卧井邊峰。",
       "香火常存社，漁鹽每奪農。",
       "年来縑帛賤，砧杵萬家舂。"
     ],
     "format": {
       "sentence_count": 8,
-      "sentence_lengths": [6, 5, 5, 5, 5, 5, 5, 5],
-      "uniform_sentence_length": null
+      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5],
+      "uniform_sentence_length": 5
     }
   },
   {

@@ -2629,14 +2629,14 @@
     "author": "葉茵",
     "paragraphs": [
       "節序暗推移，清商漸戒期。",
-      "旅懷{萘示=虫}早計，凉信柳先知。",
+      "旅懷𧊝早計，凉信柳先知。",
       "萬事到雙鬢，餘生消幾詩。",
       "最憐梁上燕，巢穩又歸時。"
     ],
     "format": {
       "sentence_count": 8,
-      "sentence_lengths": [5, 5, 7, 5, 5, 5, 5, 5],
-      "uniform_sentence_length": null
+      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5],
+      "uniform_sentence_length": 5
     }
   },
   {

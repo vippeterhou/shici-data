@@ -5642,14 +5642,14 @@
     "author": "陸游",
     "paragraphs": [
       "閑人了無事，地僻稱幽棲。",
-      "{臼市}米留雞食，移琴避燕泥。",
+      "䑔米留雞食，移琴避燕泥。",
       "桐生窗欲暗，筍長徑還迷。",
       "不作容車計，門閭儘放低。"
     ],
     "format": {
       "sentence_count": 8,
-      "sentence_lengths": [5, 5, 6, 5, 5, 5, 5, 5],
-      "uniform_sentence_length": null
+      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5],
+      "uniform_sentence_length": 5
     }
   },
   {
@@ -8450,14 +8450,14 @@
     "author": "陸游",
     "paragraphs": [
       "裊裊爐香晝掩扉，殘年真是解塵鞿。",
-      "青{食茲}旋擣通鄰好，白葛新裁製暑衣。",
+      "青𩝐旋擣通鄰好，白葛新裁製暑衣。",
       "避日小魚穿藻去，倚風輕燕拂簾飛。",
       "要知名宦非初意，三十年前已念歸。"
     ],
     "format": {
       "sentence_count": 8,
-      "sentence_lengths": [7, 7, 8, 7, 7, 7, 7, 7],
-      "uniform_sentence_length": null
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {
@@ -14051,7 +14051,7 @@
     "paragraphs": [
       "牆頭累累柿子黄，人家秋穫爭登場。",
       "長碓擣珠照地光，大甑炊玉連村香。",
-      "萬人牆進輸官倉，倉吏{炙火=肉}冷不暇嘗。",
+      "萬人牆進輸官倉，倉吏䏑冷不暇嘗。",
       "訖事散去喜若狂，醉卧相枕官道傍。",
       "數年斯民阨兇荒，轉徙溝壑殣相望。",
       "縣吏亭長如餓狼，婦女怖死兒童僵。",
@@ -14061,8 +14061,8 @@
     ],
     "format": {
       "sentence_count": 18,
-      "sentence_lengths": [7, 7, 7, 7, 7, 9, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7],
-      "uniform_sentence_length": null
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {

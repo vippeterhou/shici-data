@@ -2,7 +2,7 @@
   "created": "2026-10-23",
   "expected_unresolved": {
     "lacuna_records": 1628,
-    "lacuna_occurrences": 6633,
+    "lacuna_occurrences": 6643,
     "lacuna_at_least_25_percent": 131,
     "author_placeholder_records": 0,
     "title_placeholder_records": 139
@@ -1085,6 +1085,606 @@
       "source_value": "張公十策未風雲，周家六典姑泉石此與淵明亦何似，似處難將語凡客。",
       "value": ["張公十策未風雲，周家六典姑泉石。", "此與淵明亦何似，似處難將語凡客。"],
       "evidence": ["https://www.gushiwenku.cn/shiwen/9b68a86/"]
+    },
+    {
+      "source_file": "238000.json",
+      "source_index": 820,
+      "paragraph_index": 0,
+      "source_value": "漫郎直筆老文太師□字尤卓犖。",
+      "value": "漫郎直筆老文□，太師□字尤卓犖。",
+      "evidence": ["https://meirishici.com/poetry/hlYg"]
+    },
+    {
+      "source_file": "238000.json",
+      "source_index": 820,
+      "paragraph_index": 5,
+      "source_value": "神武妖氛清，南內淒涼淚血灑。",
+      "value": "□□神武妖氛清，南內淒涼淚血灑。",
+      "evidence": ["https://meirishici.com/poetry/hlYg"]
+    },
+    {
+      "source_file": "238000.json",
+      "source_index": 820,
+      "paragraph_index": 6,
+      "source_value": "一時大業中興唐，萬世□虎狼。",
+      "value": "一時大業中興唐，萬世□□□虎狼。",
+      "evidence": ["https://meirishici.com/poetry/hlYg"]
+    },
+    {
+      "source_file": "238000.json",
+      "source_index": 820,
+      "paragraph_index": 7,
+      "source_value": "從今罪案休拈起，祇挹□與元郎。",
+      "value": "從今罪案休拈起，祇挹□□與元郎。",
+      "evidence": ["https://meirishici.com/poetry/hlYg"]
+    },
+    {
+      "source_file": "003000.json",
+      "source_index": 656,
+      "paragraph_index": 14,
+      "source_value": "□□□□□□□，□金液。",
+      "value": "□□□□□□□，□金液□□□□。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0001.json"]
+    },
+    {
+      "source_file": "105000.json",
+      "source_index": 550,
+      "paragraph_index": 21,
+      "source_value": "池凉蛙閤閤，徑暖羽{甍瓦=羽}{甍瓦=羽}。",
+      "value": "池凉蛙閤閤，徑暖羽𦒃𦒃。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0064.json"]
+    },
+    {
+      "source_file": "096000.json",
+      "source_index": 971,
+      "paragraph_index": 1,
+      "source_value": "食無臠{炙火=肉}情勿傷，祭不毛血貧太酷。",
+      "value": "食無臠䏑情勿傷，祭不毛血貧太酷。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0116.json"]
+    },
+    {
+      "source_file": "086000.json",
+      "source_index": 973,
+      "paragraph_index": 6,
+      "source_value": "将分壤地辨壚{擥手=木}，要追禹跡窮岷嶓。",
+      "value": "将分壤地辨壚㯺，要追禹跡窮岷嶓。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0089.json"]
+    },
+    {
+      "source_file": "135000.json",
+      "source_index": 557,
+      "paragraph_index": 0,
+      "source_value": "星斗闌干曉，窗扉曨{日怱}明。",
+      "value": "星斗闌干曉，窗扉曨昒明。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0009.json"]
+    },
+    {
+      "source_file": "125000.json",
+      "source_index": 236,
+      "paragraph_index": 20,
+      "source_value": "他時舊交念，闊{門扁}寄樵漁。",
+      "value": "他時舊交念，闊㾫寄樵漁。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0124.json"]
+    },
+    {
+      "source_file": "103000.json",
+      "source_index": 15,
+      "paragraph_index": 2,
+      "source_value": "雲意斷渰渰，雨聲閟{洱舌}{洱舌}。",
+      "value": "雲意斷渰渰，雨聲閟𣽅𣽅。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0056.json"]
+    },
+    {
+      "source_file": "103000.json",
+      "source_index": 16,
+      "paragraph_index": 2,
+      "source_value": "駕言往空谷，卧聽驚瀨{洱舌}。",
+      "value": "駕言往空谷，卧聽驚瀨𣽅。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0056.json"]
+    },
+    {
+      "source_file": "103000.json",
+      "source_index": 17,
+      "paragraph_index": 2,
+      "source_value": "雲雷動地來，一夜雨聲{洱舌}。",
+      "value": "雲雷動地來，一夜雨聲𣽅。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0056.json"]
+    },
+    {
+      "source_file": "171000.json",
+      "source_index": 350,
+      "paragraph_index": 3,
+      "source_value": "成壞不將供一笑，爭如烟外{罒/囨}漁郎。",
+      "value": "成壞不將供一笑，爭如烟外𦊔漁郎。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0014.json"]
+    },
+    {
+      "source_file": "171000.json",
+      "source_index": 737,
+      "paragraph_index": 1,
+      "source_value": "隨人不但羹魚美，解道江{揺扌=虫}似鹿頭。",
+      "value": "隨人不但羹魚美，解道江𧎼似鹿頭。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0014.json"]
+    },
+    {
+      "source_file": "195000.json",
+      "source_index": 662,
+      "paragraph_index": 2,
+      "source_value": "斷無清夢飛蓬島，剩有{宀旲}搜到草池。",
+      "value": "斷無清夢飛蓬島，剩有𠖇搜到草池。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0163.json"]
+    },
+    {
+      "source_file": "036000.json",
+      "source_index": 134,
+      "paragraph_index": 2,
+      "source_value": "沙鳥宛疑鳬{罒/与}翥，露蜂猶學玉簫聲。",
+      "value": "沙鳥宛疑鳬𤉱翥，露蜂猶學玉簫聲。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0035.json"]
+    },
+    {
+      "source_file": "026000.json",
+      "source_index": 516,
+      "paragraph_index": 14,
+      "source_value": "吾心本皎皎，彼詬徒{口顔}{口顔}。",
+      "value": "吾心本皎皎，彼詬徒㘖㘖。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0022.json"]
+    },
+    {
+      "source_file": "112000.json",
+      "source_index": 311,
+      "paragraph_index": 10,
+      "source_value": "溫伯况可人，康{巩/言}亦脫俗。",
+      "value": "溫伯况可人，康𧦬亦脫俗。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0043.json"]
+    },
+    {
+      "source_file": "018000.json",
+      "source_index": 89,
+      "paragraph_index": 4,
+      "source_value": "栩栩來莊蝶，{瞢目=羽}{瞢目=羽}失夏蟲。",
+      "value": "栩栩來莊蝶，𦒃𦒃失夏蟲。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0164.json"]
+    },
+    {
+      "source_file": "001000.json",
+      "source_index": 104,
+      "paragraph_index": 18,
+      "source_value": "{蜳攵}𧍪與鮫魚，子母長相隨。",
+      "value": "𧑒𧍪與鮫魚，子母長相隨。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0105.json"]
+    },
+    {
+      "source_file": "001000.json",
+      "source_index": 109,
+      "paragraph_index": 6,
+      "source_value": "溪童乞火朝敲竹，山鬼聽琴夜撼{枦睘}。",
+      "value": "溪童乞火朝敲竹，山鬼聽琴夜撼𣟴。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0043.json"]
+    },
+    {
+      "source_file": "146000.json",
+      "source_index": 910,
+      "paragraph_index": 3,
+      "source_value": "鬼穴勇爭覷，仙扃誰得{枦/睘}。",
+      "value": "鬼穴勇爭覷，仙扃誰得𣟴。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0100.json"]
+    },
+    {
+      "source_file": "124000.json",
+      "source_index": 411,
+      "paragraph_index": 2,
+      "source_value": "風靜鳶飛猶跕跕，日斜蚊聚已{甍瓦=羽}{甍瓦=羽}。",
+      "value": "風靜鳶飛猶跕跕，日斜蚊聚已𦒃𦒃。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0044.json"]
+    },
+    {
+      "source_file": "134000.json",
+      "source_index": 804,
+      "paragraph_index": 0,
+      "source_value": "泥黦{糭米=木}鞋雨墊巾，閑遊又送一年春。",
+      "value": "泥黦棕鞋雨墊巾，閑遊又送一年春。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0009.json"]
+    },
+    {
+      "source_file": "068000.json",
+      "source_index": 616,
+      "paragraph_index": 3,
+      "source_value": "書成泥首懶{扌舁}櫬，定是蒼生不我遭。",
+      "value": "書成泥首懶𢱲櫬，定是蒼生不我遭。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0086.json"]
+    },
+    {
+      "source_file": "035000.json",
+      "source_index": 21,
+      "paragraph_index": 6,
+      "source_value": "燕人寸腴不足貴，專諸全{炙火=肉}非珍味。",
+      "value": "燕人寸腴不足貴，專諸全䏑非珍味。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0140.json"]
+    },
+    {
+      "source_file": "035000.json",
+      "source_index": 127,
+      "paragraph_index": 2,
+      "source_value": "尚想飛鳬{罒与}，終辜憶戴船。",
+      "value": "尚想飛鳬𤉱，終辜憶戴船。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0139.json"]
+    },
+    {
+      "source_file": "035000.json",
+      "source_index": 699,
+      "paragraph_index": 18,
+      "source_value": "舉翼王喬{血／与}，排雲子晉簫。",
+      "value": "舉翼王喬𤉱，排雲子晉簫。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0139.json"]
+    },
+    {
+      "source_file": "013000.json",
+      "source_index": 694,
+      "paragraph_index": 8,
+      "source_value": "咀嚼患{炙火=肉}小，煨炮驚殻紅。",
+      "value": "咀嚼患䏑小，煨炮驚殻紅。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0031.json"]
+    },
+    {
+      "source_file": "013000.json",
+      "source_index": 840,
+      "paragraph_index": 17,
+      "source_value": "鱸膾古來美，梟{炙火=肉}今且推。",
+      "value": "鱸膾古來美，梟䏑今且推。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0031.json"]
+    },
+    {
+      "source_file": "144000.json",
+      "source_index": 196,
+      "paragraph_index": 0,
+      "source_value": "法{澽刂}瘴癘鄉，六月旱爍石。",
+      "value": "法𤁴瘴癘鄉，六月旱爍石。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0004.json"]
+    },
+    {
+      "source_file": "095000.json",
+      "source_index": 495,
+      "paragraph_index": 2,
+      "source_value": "嗅香起還泊，{甍瓦=羽}{甍瓦=羽}動天機。",
+      "value": "嗅香起還泊，𦒃𦒃動天機。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0080.json"]
+    },
+    {
+      "source_file": "012000.json",
+      "source_index": 171,
+      "paragraph_index": 2,
+      "source_value": "翣霧迷歸柩，{流氵=忄}風慘葬原。",
+      "value": "翣霧迷歸柩，㤝風慘葬原。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0092.json"]
+    },
+    {
+      "source_file": "241000.json",
+      "source_index": 861,
+      "paragraph_index": 15,
+      "source_value": "酸漿辣{艹酟}，甘薺苦荼。",
+      "value": "酸漿辣䔯，甘薺苦荼。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0042.json"]
+    },
+    {
+      "source_file": "215000.json",
+      "source_index": 767,
+      "paragraph_index": 0,
+      "source_value": "八尺{馬昂}龍雪到蹄，阿瞞騎罷阿環騎。",
+      "value": "八尺𩤶龍雪到蹄，阿瞞騎罷阿環騎。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0067.json"]
+    },
+    {
+      "source_file": "079000.json",
+      "source_index": 260,
+      "paragraph_index": 1,
+      "source_value": "粉團高氣薰，鵝{炙火=肉}椒菜覆。",
+      "value": "粉團高氣薰，鵝䏑椒菜覆。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0064.json"]
+    },
+    {
+      "source_file": "024000.json",
+      "source_index": 569,
+      "paragraph_index": 9,
+      "source_value": "馮侯抗議亦殊健，短鈎長{缶丕}相撐摐。",
+      "value": "馮侯抗議亦殊健，短鈎長𦈮相撐摐。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0125.json"]
+    },
+    {
+      "source_file": "024000.json",
+      "source_index": 829,
+      "paragraph_index": 2,
+      "source_value": "堤開獨去媻珊女，柳下相逢輕{車录}車。",
+      "value": "堤開獨去媻珊女，柳下相逢輕𨌠車。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0124.json"]
+    },
+    {
+      "source_file": "034000.json",
+      "source_index": 857,
+      "paragraph_index": 12,
+      "source_value": "從容外形骸，約略陳酒{炙火=肉}。",
+      "value": "從容外形骸，約略陳酒䏑。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0140.json"]
+    },
+    {
+      "source_file": "031000.json",
+      "source_index": 737,
+      "paragraph_index": 6,
+      "source_value": "笞兵夜半投死地，雪濕不敢燃薪{艹點}。",
+      "value": "笞兵夜半投死地，雪濕不敢燃薪䕸。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0003.json"]
+    },
+    {
+      "source_file": "031000.json",
+      "source_index": 821,
+      "paragraph_index": 2,
+      "source_value": "余嘗憐洺民，{舃臼=血}鹵半不治。",
+      "value": "余嘗憐洺民，𤉱鹵半不治。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0003.json"]
+    },
+    {
+      "source_file": "031000.json",
+      "source_index": 845,
+      "paragraph_index": 6,
+      "source_value": "{糹丐}懷青齊間，萬樹蔭平陸。",
+      "value": "𥾝懷青齊間，萬樹蔭平陸。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0003.json"]
+    },
+    {
+      "source_file": "031000.json",
+      "source_index": 913,
+      "paragraph_index": 35,
+      "source_value": "山溪雖峻惡，高眺發蒙{目市}。",
+      "value": "山溪雖峻惡，高眺發蒙𥄔。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0003.json"]
+    },
+    {
+      "source_file": "031000.json",
+      "source_index": 959,
+      "paragraph_index": 2,
+      "source_value": "彼昏何爲者，誣構來{口顔}{口顔}。",
+      "value": "彼昏何爲者，誣構來㘖㘖。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0003.json"]
+    },
+    {
+      "source_file": "132000.json",
+      "source_index": 651,
+      "paragraph_index": 6,
+      "source_value": "{糭米=木}花蒸煮蘸醯醬，薑茁披剝腌糟醅。",
+      "value": "棕花蒸煮蘸醯醬，薑茁披剝腌糟醅。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0013.json"]
+    },
+    {
+      "source_file": "006000.json",
+      "source_index": 574,
+      "paragraph_index": 2,
+      "source_value": "鳴鳩春{殻几=子}先疇廢，寒蝶秋菘老圃荒。",
+      "value": "鳴鳩春㝅先疇廢，寒蝶秋菘老圃荒。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0109.json"]
+    },
+    {
+      "source_file": "183000.json",
+      "source_index": 749,
+      "paragraph_index": 10,
+      "source_value": "朝披神芝圖，暮試{扟扌=飠}飯方。",
+      "value": "朝披神芝圖，暮試𩠇飯方。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0033.json"]
+    },
+    {
+      "source_file": "201000.json",
+      "source_index": 819,
+      "paragraph_index": 3,
+      "source_value": "跳出{囪頁}門殊未得，堪憐老却苦吟身。",
+      "value": "跳出䪿門殊未得，堪憐老却苦吟身。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0153.json"]
+    },
+    {
+      "source_file": "211000.json",
+      "source_index": 192,
+      "paragraph_index": 1,
+      "source_value": "旅懷{萘示=虫}早計，凉信柳先知。",
+      "value": "旅懷𧊝早計，凉信柳先知。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0050.json"]
+    },
+    {
+      "source_file": "198000.json",
+      "source_index": 357,
+      "paragraph_index": 2,
+      "source_value": "各自分牛{炙火=肉}，何曾貫虱心。",
+      "value": "各自分牛䏑，何曾貫虱心。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0151.json"]
+    },
+    {
+      "source_file": "131000.json",
+      "source_index": 374,
+      "paragraph_index": 1,
+      "source_value": "{臼市}米留雞食，移琴避燕泥。",
+      "value": "䑔米留雞食，移琴避燕泥。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0005.json"]
+    },
+    {
+      "source_file": "131000.json",
+      "source_index": 561,
+      "paragraph_index": 1,
+      "source_value": "青{食茲}旋擣通鄰好，白葛新裁製暑衣。",
+      "value": "青𩝐旋擣通鄰好，白葛新裁製暑衣。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0008.json"]
+    },
+    {
+      "source_file": "131000.json",
+      "source_index": 938,
+      "paragraph_index": 2,
+      "source_value": "萬人牆進輸官倉，倉吏{炙火=肉}冷不暇嘗。",
+      "value": "萬人牆進輸官倉，倉吏䏑冷不暇嘗。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0013.json"]
+    },
+    {
+      "source_file": "049000.json",
+      "source_index": 981,
+      "paragraph_index": 0,
+      "source_value": "{禜示=石}渠斜與昆河接，河遠渠慳幾可涉。",
+      "value": "䃕渠斜與昆河接，河遠渠慳幾可涉。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0065.json"]
+    },
+    {
+      "source_file": "059000.json",
+      "source_index": 137,
+      "paragraph_index": 1,
+      "source_value": "散堆亂帙覘午{釒厯}，穿穴殫殘真蠹魚。",
+      "value": "散堆亂帙覘午䥶，穿穴殫殘真蠹魚。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0019.json"]
+    },
+    {
+      "source_file": "059000.json",
+      "source_index": 192,
+      "paragraph_index": 36,
+      "source_value": "卑溼{口羞}梁傅，星霜挂魏牟。",
+      "value": "卑溼嗟梁傅，星霜挂魏牟。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0019.json"]
+    },
+    {
+      "source_file": "014000.json",
+      "source_index": 957,
+      "paragraph_index": 4,
+      "source_value": "而復副醇{酉盆}，或乞自諸己。",
+      "value": "而復副醇䤈，或乞自諸己。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0031.json"]
+    },
+    {
+      "source_file": "128000.json",
+      "source_index": 572,
+      "paragraph_index": 6,
+      "source_value": "杜老死牛{炙火=肉}，千古懲禍敗。",
+      "value": "杜老死牛䏑，千古懲禍敗。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0012.json"]
+    },
+    {
+      "source_file": "050000.json",
+      "source_index": 724,
+      "paragraph_index": 0,
+      "source_value": "歲熟禾論{禾/朿}，人歸夜擊鐘。",
+      "value": "歲熟禾論𥟈，人歸夜擊鐘。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0131.json"]
+    },
+    {
+      "source_file": "040000.json",
+      "source_index": 281,
+      "paragraph_index": 3,
+      "source_value": "攀援上下豈無意，新林落日風{風噪}{風噪}。",
+      "value": "攀援上下豈無意，新林落日風𩙰𩙰。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0051.json"]
+    },
+    {
+      "source_file": "032000.json",
+      "source_index": 342,
+      "paragraph_index": 0,
+      "source_value": "先生貧敝古人風，{糹丐}想柴桑在眼中。",
+      "value": "先生貧敝古人風，𥾝想柴桑在眼中。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0002.json"]
+    },
+    {
+      "source_file": "129000.json",
+      "source_index": 113,
+      "paragraph_index": 1,
+      "source_value": "適得建溪春，頗憶松下{父/鬲}。",
+      "value": "適得建溪春，頗憶松下釜。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0012.json"]
+    },
+    {
+      "source_file": "129000.json",
+      "source_index": 269,
+      "paragraph_index": 3,
+      "source_value": "方其未遇時，鵝{炙火=肉}動英雄。",
+      "value": "方其未遇時，鵝䏑動英雄。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0012.json"]
+    },
+    {
+      "source_file": "129000.json",
+      "source_index": 552,
+      "paragraph_index": 1,
+      "source_value": "正須嘯詠風濤上，未至悲辛酒{炙火=肉}旁。",
+      "value": "正須嘯詠風濤上，未至悲辛酒䏑旁。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0007.json"]
+    },
+    {
+      "source_file": "129000.json",
+      "source_index": 913,
+      "paragraph_index": 1,
+      "source_value": "酒酸{炙火=肉}冷不得嘗，椎床大叫欲發狂。",
+      "value": "酒酸䏑冷不得嘗，椎床大叫欲發狂。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0012.json"]
+    },
+    {
+      "source_file": "202000.json",
+      "source_index": 687,
+      "paragraph_index": 5,
+      "source_value": "乃知稟元命，無間{羽戊}與狨。",
+      "value": "乃知稟元命，無間䎉與狨。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0136.json"]
+    },
+    {
+      "source_file": "202000.json",
+      "source_index": 998,
+      "paragraph_index": 2,
+      "source_value": "不賣嚇鬼符，不試{熝/匕}金訣。",
+      "value": "不賣嚇鬼符，不試𤏶金訣。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0086.json"]
+    },
+    {
+      "source_file": "212000.json",
+      "source_index": 654,
+      "paragraph_index": 5,
+      "source_value": "寧知新種梅，條{艹拱}雪霜侵。",
+      "value": "寧知新種梅，條𦶓雪霜侵。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0034.json"]
+    },
+    {
+      "source_file": "212000.json",
+      "source_index": 736,
+      "paragraph_index": 3,
+      "source_value": "霜鬚半含蕾，春{艹拱}新茁芽。",
+      "value": "霜鬚半含蕾，春𦶓新茁芽。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0034.json"]
+    },
+    {
+      "source_file": "152000.json",
+      "source_index": 672,
+      "paragraph_index": 10,
+      "source_value": "急須似吸舉深杯，莫負如澠寫甘{浢寸}。",
+      "value": "急須似吸舉深杯，莫負如澠寫甘㴻。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0075.json"]
+    },
+    {
+      "source_file": "058000.json",
+      "source_index": 392,
+      "paragraph_index": 3,
+      "source_value": "繩攣簀載肩負{扌舁}，暮夜間關來此棄。",
+      "value": "繩攣簀載肩負𢱲，暮夜間關來此棄。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0062.json"]
+    },
+    {
+      "source_file": "120000.json",
+      "source_index": 113,
+      "paragraph_index": 7,
+      "source_value": "五丁挽石投浩渺，萬指{石豕}山登嶾嶙。",
+      "value": "五丁挽石投浩渺，萬指硺山登嶾嶙。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0118.json"]
+    },
+    {
+      "source_file": "015000.json",
+      "source_index": 56,
+      "paragraph_index": 4,
+      "source_value": "美{炙火=肉}割肥鵝，大觥酌冰瓊。",
+      "value": "美䏑割肥鵝，大觥酌冰瓊。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0031.json"]
+    },
+    {
+      "source_file": "015000.json",
+      "source_index": 88,
+      "paragraph_index": 6,
+      "source_value": "百端得錢事酒{炙火=肉}，屋裏餓婦無糇糧。",
+      "value": "百端得錢事酒䏑，屋裏餓婦無糇糧。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0031.json"]
     }
   ],
   "paragraph_removals": [

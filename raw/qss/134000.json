@@ -11977,15 +11977,15 @@
     "title": "初夏出遊三首  其三",
     "author": "陸游",
     "paragraphs": [
-      "泥黦{糭米=木}鞋雨墊巾，閑遊又送一年春。",
+      "泥黦棕鞋雨墊巾，閑遊又送一年春。",
       "長歌聊對聖賢酒，羸病極知朝暮人。",
       "廢堞荒郊閑吊古，朱櫻青杏正嘗新。",
       "桃源自愛山川美，未必當時是避秦。"
     ],
     "format": {
       "sentence_count": 8,
-      "sentence_lengths": [9, 7, 7, 7, 7, 7, 7, 7],
-      "uniform_sentence_length": null
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {

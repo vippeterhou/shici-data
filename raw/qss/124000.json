@@ -6653,13 +6653,13 @@
     "paragraphs": [
       "長夏空齋冷欲冰，幾愁無米溷鄰僧。",
       "途窮誰爲一舉手，計拙自宜三折肱。",
-      "風靜鳶飛猶跕跕，日斜蚊聚已{甍瓦=羽}{甍瓦=羽}。",
+      "風靜鳶飛猶跕跕，日斜蚊聚已𦒃𦒃。",
       "此身示疾非吾病，卧看南山翠作層。"
     ],
     "format": {
       "sentence_count": 8,
-      "sentence_lengths": [7, 7, 7, 7, 7, 11, 7, 7],
-      "uniform_sentence_length": null
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {

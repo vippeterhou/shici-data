@@ -15847,13 +15847,13 @@
       "橘柚未爲精，葡萄安可擬。",
       "郭生始能贊，魏文何謬比。",
       "二果皆世珍，乃遺及賤士。",
-      "而復副醇{酉盆}，或乞自諸己。",
+      "而復副醇䤈，或乞自諸己。",
       "豈唯享遠味，終得爲直矣。"
     ],
     "format": {
       "sentence_count": 12,
-      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5, 6, 5, 5, 5],
-      "uniform_sentence_length": null
+      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5],
+      "uniform_sentence_length": 5
     }
   },
   {

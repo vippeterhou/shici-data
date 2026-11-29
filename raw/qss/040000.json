@@ -4541,12 +4541,12 @@
       "山上桃花紅欲燒，山間病老苦無聊。",
       "古人有時亦好飲，已醉復醒真似勞。",
       "誰能忘情學枯木，不如隱几看猿猱。",
-      "攀援上下豈無意，新林落日風{風噪}{風噪}。"
+      "攀援上下豈無意，新林落日風𩙰𩙰。"
     ],
     "format": {
       "sentence_count": 8,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 9],
-      "uniform_sentence_length": null
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {

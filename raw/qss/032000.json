@@ -5171,15 +5171,15 @@
     "title": "示德逢",
     "author": "王安石",
     "paragraphs": [
-      "先生貧敝古人風，{糹丐}想柴桑在眼中。",
+      "先生貧敝古人風，𥾝想柴桑在眼中。",
       "憐愍雞豚非孟子，勤勞禾黍信周公。",
       "深藏組麗三千牘，靜占寬閑五百弓。",
       "處世但令心自可，相知何藉一劉龔。"
     ],
     "format": {
       "sentence_count": 8,
-      "sentence_lengths": [7, 8, 7, 7, 7, 7, 7, 7],
-      "uniform_sentence_length": null
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {

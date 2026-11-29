@@ -11245,13 +11245,13 @@
     "title": "韓幹照夜白  其一",
     "author": "武衍",
     "paragraphs": [
-      "八尺{馬昂}龍雪到蹄，阿瞞騎罷阿環騎。",
+      "八尺𩤶龍雪到蹄，阿瞞騎罷阿環騎。",
       "絕憐千古房星魄，不見明時見亂時。"
     ],
     "format": {
       "sentence_count": 4,
-      "sentence_lengths": [8, 7, 7, 7],
-      "uniform_sentence_length": null
+      "sentence_lengths": [7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {

@@ -8169,13 +8169,13 @@
     "title": "書枕屏四首  其四",
     "author": "陸游",
     "paragraphs": [
-      "星斗闌干曉，窗扉曨{日怱}明。",
+      "星斗闌干曉，窗扉曨昒明。",
       "金門與茅店，一種是鷄聲。"
     ],
     "format": {
       "sentence_count": 4,
-      "sentence_lengths": [5, 6, 5, 5],
-      "uniform_sentence_length": null
+      "sentence_lengths": [5, 5, 5, 5],
+      "uniform_sentence_length": 5
     }
   },
   {

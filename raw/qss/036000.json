@@ -1945,13 +1945,13 @@
     "paragraphs": [
       "驂鶴凌空載舊經，至今風月有餘清。",
       "軒窗物外無塵到，芝朮香中作眼明。",
-      "沙鳥宛疑鳬{罒/与}翥，露蜂猶學玉簫聲。",
+      "沙鳥宛疑鳬𤉱翥，露蜂猶學玉簫聲。",
       "高僧不厭庸人擾，煮茗欣顔每見近。"
     ],
     "format": {
       "sentence_count": 8,
-      "sentence_lengths": [7, 7, 7, 7, 8, 7, 7, 7],
-      "uniform_sentence_length": null
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {

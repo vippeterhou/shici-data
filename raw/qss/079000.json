@@ -4012,7 +4012,7 @@
     "author": "謝薖",
     "paragraphs": [
       "今晨定何祥，桃柳各映户。",
-      "粉團高氣薰，鵝{炙火=肉}椒菜覆。",
+      "粉團高氣薰，鵝䏑椒菜覆。",
       "朝餐隨土風，盃酒晚來具。",
       "綵絲纒祭筒，畫楫誇競渡。",
       "楚人哀怨情，正以屈子故。",
@@ -4022,8 +4022,8 @@
     ],
     "format": {
       "sentence_count": 16,
-      "sentence_lengths": [5, 5, 5, 7, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5],
-      "uniform_sentence_length": null
+      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5],
+      "uniform_sentence_length": 5
     }
   },
   {

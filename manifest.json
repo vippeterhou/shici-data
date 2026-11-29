@@ -14,15 +14,15 @@
     },
     "qss": {
       "asset": "qss.jsonl.gz",
-      "compressed_bytes": 43377184,
+      "compressed_bytes": 43375971,
       "poem_count": 254017,
-      "sha256": "8a881b06078b307cadd85f4d4b844d50e4e763f568b4b5eb7e3d1dbec04b6e8b"
+      "sha256": "8286d6856f7fc3ee64341a08ef84e04dbb7be316437d52120f3b8d7bb03c4aca"
     },
     "qts": {
       "asset": "qts.jsonl.gz",
-      "compressed_bytes": 8403862,
+      "compressed_bytes": 8403765,
       "poem_count": 47609,
-      "sha256": "4da1812eb52828fb54cd5b5184d686044a2de15bb57ae94165b8b1603aa6cdcd"
+      "sha256": "eb7dd7e7b1a0f170a03ad09ae33e873723321767ecdccd01d33ce7267f87d7e7"
     },
     "sc300": {
       "asset": "sc300.jsonl.gz",
@@ -38,9 +38,9 @@
     },
     "ts300": {
       "asset": "ts300.jsonl.gz",
-      "compressed_bytes": 52036,
+      "compressed_bytes": 52021,
       "poem_count": 320,
-      "sha256": "f6a1434b4a5f867e9e33ee2178f64cf3e272124f3a0e6aa94c4e59d361fe8a15"
+      "sha256": "ade430f940ad4a00817c32d9c44b9a1eaa03ce887278c693ac4718f7eb3562d2"
     }
   },
   "dictionaries": {
@@ -55,7 +55,7 @@
       "sha256": "0212033203729e7fcfced71321ee0c7ee249e5dec1a82ce42ff3f12813ce4a12"
     }
   },
-  "generated_at": "2026-11-29T15:36:00.005659+00:00",
+  "generated_at": "2026-11-29T15:56:26.829079+00:00",
   "schema_version": 5,
   "total_poems": 325104,
   "version": "v3.3.0"

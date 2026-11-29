@@ -3037,7 +3037,7 @@
     "title": "芙蓉橋",
     "author": "梁介",
     "paragraphs": [
-      "法{澽刂}瘴癘鄉，六月旱爍石。",
+      "法𤁴瘴癘鄉，六月旱爍石。",
       "榆柳秋不枯，蛇虺冬不蟄。",
       "長橋坐清虛，足以度朝夕。",
       "汲井埋深盆，芙蕖間紅白。",
@@ -3046,8 +3046,8 @@
     ],
     "format": {
       "sentence_count": 12,
-      "sentence_lengths": [6, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5],
-      "uniform_sentence_length": null
+      "sentence_lengths": [5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5, 5],
+      "uniform_sentence_length": 5
     }
   },
   {
