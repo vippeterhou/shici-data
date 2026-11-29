@@ -185,12 +185,12 @@
     "title": "宿蒼溪館",
     "author": "劉滄",
     "paragraphs": [
-      "孤館門開對碧岑，竹窗燈下聽猿吟。巴山夜雨別離夢，",
+      "孤館門開對碧岑，竹窗燈下聽猿吟。巴山夜雨別離夢，秦塞舊山迢遞心。滿地莓苔生近水，幾株楊柳自成陰。",
       "空思知己隔雲嶺，鄉路獨歸春草深。"
     ],
     "format": {
-      "sentence_count": 5,
-      "sentence_lengths": [7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },
@@ -1277,12 +1277,12 @@
     "title": "送元敘上人歸上黨",
     "author": "劉滄",
     "paragraphs": [
-      "太行關路戰塵收，白日思鄉別沃州。薄暮焚香臨野燒，清晨漱齒涉寒流。山上孤城對驛樓。",
+      "太行關路戰塵收，白日思鄉別沃州。薄暮焚香臨野燒，清晨漱齒涉寒流。溪邊殘壘空雲木，山上孤城對驛樓。",
       "此去寂寥尋舊跡，蒼苔滿徑竹齋秋。"
     ],
     "format": {
-      "sentence_count": 7,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },

@@ -42,12 +42,12 @@
     "title": "湖州韋長史山居",
     "author": "許渾",
     "paragraphs": [
-      "一官唯買晝公堂，但得身閑日自長。琴曲少聲重勘譜，藥丸多忌更尋方。溪浮箬葉添醅綠，",
+      "一官唯買晝公堂，但得身閑日自長。琴曲少聲重勘譜，藥丸多忌更尋方。溪浮箬葉添醅綠，泉繞松根助茗香。",
       "明日鱖魚何處釣，門前春水似滄浪。"
     ],
     "format": {
-      "sentence_count": 7,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },
@@ -433,12 +433,12 @@
     "title": "題故李秀才居",
     "author": "許渾",
     "paragraphs": [
-      "曾醉笙歌日正遲，醉中相送易前期。橘花滿地人亡後，琴倚舊窗塵漠漠，劍埋新塚草離離。",
+      "曾醉笙歌日正遲，醉中相送易前期。橘花滿地人亡後，菰葉連天雁過時。琴倚舊窗塵漠漠，劍埋新塚草離離。",
       "河橋酒熟平生事，更向東流奠一厄。"
     ],
     "format": {
-      "sentence_count": 7,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },
@@ -446,12 +446,12 @@
     "title": "韶州韶陽樓夜宴",
     "author": "許渾",
     "paragraphs": [
-      "待月西樓卷翠羅，玉杯瑤瑟近星河。簾前碧樹窮秋密，",
+      "待月西樓卷翠羅，玉杯瑤瑟近星河。簾前碧樹窮秋密，窗外青山薄暮多。鴝鵒未知狂客醉，鷓鴣先讓美人歌。",
       "使君莫惜通宵飲，刀筆初從馬伏波。"
     ],
     "format": {
-      "sentence_count": 5,
-      "sentence_lengths": [7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },

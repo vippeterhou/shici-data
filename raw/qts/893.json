@@ -27,14 +27,14 @@
     "title": "訴衷情",
     "author": "毛文錫",
     "paragraphs": [
-      "桃花流水漾縱橫，春晝彩霞明。劉郎去，阮郎行，",
+      "桃花流水漾縱橫，春晝彩霞明。劉郎去，阮郎行，惆悵恨難平。",
       "愁坐對雲屏，算歸程。何時攜手洞邊迎，訴衷情。",
-      "鴛鴦交頸繡衣輕，碧沼藕花馨。偎藻荇，映蘭汀，",
+      "鴛鴦交頸繡衣輕，碧沼藕花馨。偎藻荇，映蘭汀，和雨浴浮萍。",
       "思婦對心驚，想邊庭。何時解佩掩雲屏，訴衷情。"
     ],
     "format": {
-      "sentence_count": 16,
-      "sentence_lengths": [7, 5, 3, 3, 5, 3, 7, 3, 7, 5, 3, 3, 5, 3, 7, 3],
+      "sentence_count": 18,
+      "sentence_lengths": [7, 5, 3, 3, 5, 5, 3, 7, 3, 7, 5, 3, 3, 5, 5, 3, 7, 3],
       "uniform_sentence_length": null
     }
   },
@@ -380,11 +380,11 @@
     "author": "和凝",
     "paragraphs": [
       "天欲曉，宮漏穿花聲繚繞，窗裏星光少。",
-      "冷露寒侵帳額，殘月光沈樹杪。夢斷錦幃空悄悄，"
+      "冷露寒侵帳額，殘月光沈樹杪。夢斷錦幃空悄悄，強起愁眉小。"
     ],
     "format": {
-      "sentence_count": 6,
-      "sentence_lengths": [3, 7, 5, 6, 6, 7],
+      "sentence_count": 7,
+      "sentence_lengths": [3, 7, 5, 6, 6, 7, 5],
       "uniform_sentence_length": null
     }
   },

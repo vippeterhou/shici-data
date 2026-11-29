@@ -139,6 +139,106 @@ def test_source_files_are_sorted(tmp_path: Path) -> None:
     ]
 
 
+@pytest.mark.parametrize(
+    ("corpus_name", "source"),
+    [
+        ("qts", release.RAW_DIRECTORY / "qts" / "435.json"),
+        ("ts300", release.RAW_DIRECTORY / "ts300" / "ts300.json"),
+    ],
+)
+def test_chang_hen_ge_retains_complete_text(
+    corpus_name: str,
+    source: Path,
+) -> None:
+    poem = next(
+        record
+        for record in normalized_records(Corpus(corpus_name, source))
+        if record["title"] == "長恨歌" and record["author"] == "白居易"
+    )
+
+    assert "能以精誠致魂魄。為感君王輾轉思，遂教方士殷勤覓。" in "".join(
+        poem["paragraphs"]
+    )
+    assert poem["format"] == {
+        "sentence_count": 120,
+        "sentence_lengths": [7] * 120,
+        "uniform_sentence_length": 7,
+    }
+
+
+@pytest.mark.parametrize(
+    ("source", "title", "expected_text", "sentence_count"),
+    [
+        (
+            release.RAW_DIRECTORY / "qss" / "020000.json",
+            "和蘇著作麻姑十詠 魯公碑 其二",
+            "安得同寶鎮，收藏在天府。",
+            4,
+        ),
+        (
+            release.RAW_DIRECTORY / "qss" / "030000.json",
+            "次韵次中寄莘老學士  其二",
+            "佐幕暫來光右席，還家聊去植芳籬。",
+            4,
+        ),
+    ],
+)
+def test_qss_split_boundaries_retain_complete_couplets(
+    source: Path,
+    title: str,
+    expected_text: str,
+    sentence_count: int,
+) -> None:
+    poem = next(
+        record
+        for record in normalized_records(Corpus("qss", source))
+        if record["title"] == title
+    )
+
+    assert expected_text in poem["paragraphs"]
+    assert poem["format"]["sentence_count"] == sentence_count
+
+
+@pytest.mark.parametrize(
+    ("source_name", "title", "expected_text", "sentence_count"),
+    [
+        (
+            "403.json",
+            (
+                "僧如展及韋載同遊碧澗寺，各賦詩，予落句云，他生莫忘靈山座，"
+                "滿壁人名後會稀，展共吟他生之句，因話釋氏緣會，所以莫不悽然，"
+                "久之不十日而展公長逝，驚悼返覆，則他生豈有兆耶？其間展公仍賦"
+                "黃字五十韻，飛札相示，予方屬和未畢，自此不復撰成，徒以四韻為識"
+            ),
+            "紫毫飛劄看猶濕，黃字新詩和未成。",
+            8,
+        ),
+        (
+            "414.json",
+            "遭風二十韻",
+            "喚上驛亭還酩酊，兩行紅袖拂樽罍。",
+            40,
+        ),
+    ],
+)
+def test_qts_rhyme_count_poems_retain_complete_text(
+    source_name: str,
+    title: str,
+    expected_text: str,
+    sentence_count: int,
+) -> None:
+    poem = next(
+        record
+        for record in normalized_records(
+            Corpus("qts", release.RAW_DIRECTORY / "qts" / source_name)
+        )
+        if record["title"] == title
+    )
+
+    assert expected_text in "".join(poem["paragraphs"])
+    assert poem["format"]["sentence_count"] == sentence_count
+
+
 def test_generates_content_id(tmp_path: Path) -> None:
     record = {
         "title": "测试",

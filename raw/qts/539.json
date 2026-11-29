@@ -499,12 +499,12 @@
     "title": "送崔玨往西川",
     "author": "李商隱",
     "paragraphs": [
-      "年少因何有旅愁，欲為東下更西遊。一條雪浪吼巫峽，",
+      "年少因何有旅愁，欲為東下更西遊。一條雪浪吼巫峽，千里火雲燒益州。蔔肆至今多寂寞，酒壚從古擅風流。",
       "浣花箋紙桃花色，好好題詩詠玉鉤。"
     ],
     "format": {
-      "sentence_count": 5,
-      "sentence_lengths": [7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },

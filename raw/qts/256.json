@@ -186,12 +186,12 @@
     "title": "贈喬琳",
     "author": "劉昚虛",
     "paragraphs": [
-      "去年上策不見收，今年寄食仍淹留。羨君有酒能共醉，",
-      "如今七貴方自尊，羨君不過七貴門。丈夫會應有知己，"
+      "去年上策不見收，今年寄食仍淹留。羨君有酒能共醉，羨君無錢能不憂。如今五侯不待客，羨君不問五侯宅。",
+      "如今七貴方自尊，羨君不過七貴門。丈夫會應有知己，世上悠悠何足論。"
     ],
     "format": {
-      "sentence_count": 6,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7],
+      "sentence_count": 10,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },
@@ -200,11 +200,11 @@
     "author": "劉昚虛",
     "paragraphs": [
       "昨日一花開，今日一花開；今日花正好，昨日花已老。",
-      "人生不得長少年，莫惜床頭酤酒錢；請君有錢向酒家，"
+      "人生不得長少年，莫惜床頭酤酒錢；請君有錢向酒家，君不見茙葵花。"
     ],
     "format": {
-      "sentence_count": 7,
-      "sentence_lengths": [5, 5, 5, 5, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [5, 5, 5, 5, 7, 7, 7, 6],
       "uniform_sentence_length": null
     }
   },

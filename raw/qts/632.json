@@ -342,11 +342,11 @@
     "title": "雜言",
     "author": "司空圖",
     "paragraphs": [
-      "烏飛飛，兔蹶蹶，朝來暮去驅時節。女媧只解補青天，"
+      "烏飛飛，兔蹶蹶，朝來暮去驅時節。女媧只解補青天，不解煎膠粘日月。"
     ],
     "format": {
-      "sentence_count": 4,
-      "sentence_lengths": [3, 3, 7, 7],
+      "sentence_count": 5,
+      "sentence_lengths": [3, 3, 7, 7, 7],
       "uniform_sentence_length": null
     }
   },
@@ -367,14 +367,14 @@
     "title": "淅上",
     "author": "司空圖",
     "paragraphs": [
-      "華下支離已隔河，又來此地避干戈。山田漸廣猿時到，",
+      "華下支離已隔河，又來此地避干戈。山田漸廣猿時到，村舍新添燕亦多。丹桂石楠宜並長，秦雲楚雨暗相和。",
       "兒童栗熟迷歸路，歸得仍隨牧豎歌。",
-      "西北鄉關近帝京，煙塵一片正傷情。愁看地色連空色，",
+      "西北鄉關近帝京，煙塵一片正傷情。愁看地色連空色，靜聽歌聲似哭聲。紅蓼滿村人不在，青山繞檻路難平。",
       "從他煙棹更南去，休向津頭問去程。"
     ],
     "format": {
-      "sentence_count": 10,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7, 7, 7],
+      "sentence_count": 16,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },
@@ -525,12 +525,12 @@
     "title": "光啟四年春戊申",
     "author": "司空圖",
     "paragraphs": [
-      "亂後燒殘數架書，峰前猶自戀吾廬。忘機漸喜逢人少，孤嶼池痕春漲滿，小闌花韻午晴初。",
+      "亂後燒殘數架書，峰前猶自戀吾廬。忘機漸喜逢人少，覽鏡空憐待鶴疏。孤嶼池痕春漲滿，小闌花韻午晴初。",
       "酣歌自適逃名久，不必門多長者車。"
     ],
     "format": {
-      "sentence_count": 7,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },

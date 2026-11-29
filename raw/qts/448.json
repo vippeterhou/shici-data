@@ -598,12 +598,12 @@
     "title": "出使在途所騎馬死改乘肩輿將歸長安偶詠旅懷寄太原李相公",
     "author": "白居易",
     "paragraphs": [
-      "驛路崎嶇泥雪寒，欲登籃輿一長歎。風光不見桃花騎，",
+      "驛路崎嶇泥雪寒，欲登籃輿一長歎。風光不見桃花騎，塵土空留杏葉鞍。喪乘獨歸殊不易，脫驂相贈豈為難。",
       "並州好馬應無數，不怕旌旄試覓看。"
     ],
     "format": {
-      "sentence_count": 5,
-      "sentence_lengths": [7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },
@@ -731,12 +731,12 @@
     "title": "將發洛中枉令狐相公手劄兼辱二篇寵行以長句答之",
     "author": "白居易",
     "paragraphs": [
-      "尺素忽驚來梓澤，雙金不惜送蓬山。八行落泊飛雲雨，",
+      "尺素忽驚來梓澤，雙金不惜送蓬山。八行落泊飛雲雨，玉韻乍聽堪醒酒，銀鉤細讀當披顏。",
       "收藏便作終身寶，何啻三年懷袖間。"
     ],
     "format": {
-      "sentence_count": 5,
-      "sentence_lengths": [7, 7, 7, 7, 7],
+      "sentence_count": 7,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },

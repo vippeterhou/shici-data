@@ -942,12 +942,12 @@
     "title": "寄張祜",
     "author": "李群玉",
     "paragraphs": [
-      "越水吳山任興行，五湖雲月掛高情。不游都邑稱平子，只向江東作步兵。昔歲芳聲到童稚，",
+      "越水吳山任興行，五湖雲月掛高情。不游都邑稱平子，只向江東作步兵。昔歲芳聲到童稚，老來佳句遍公卿。",
       "如君氣力波瀾地，留取陰何沈範名。"
     ],
     "format": {
-      "sentence_count": 7,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },
@@ -1072,12 +1072,12 @@
     "title": "請告南歸留別同館",
     "author": "李群玉",
     "paragraphs": [
-      "一點燈前獨坐身，西風初動帝城砧。不勝庾信鄉關思，遂作陶潛歸去吟。",
+      "一點燈前獨坐身，西風初動帝城砧。不勝庾信鄉關思，遂作陶潛歸去吟。書閣乍離情黯黯，",
       "應憐一別瀛洲侶，萬里單飛雲外深。"
     ],
     "format": {
-      "sentence_count": 6,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7],
+      "sentence_count": 7,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },
@@ -1228,12 +1228,12 @@
     "title": "同鄭相並歌姬小飲戲贈",
     "author": "李群玉",
     "paragraphs": [
-      "裙拖六幅湘江水，鬢聳巫山一段雲。風格只應天上有，",
+      "裙拖六幅湘江水，鬢聳巫山一段雲。風格只應天上有，歌聲豈合世間聞。胸前瑞雪燈斜照，眼底桃花酒半醺。",
       "不是相如憐賦客，爭教容易見文君。"
     ],
     "format": {
-      "sentence_count": 5,
-      "sentence_lengths": [7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },

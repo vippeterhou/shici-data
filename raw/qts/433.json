@@ -1147,11 +1147,11 @@
     "author": "白居易",
     "paragraphs": [
       "南宮鴛鴦地，何忽烏來止。故人錦帳郎，聞烏笑相視。",
-      "疑烏報消息，望我歸鄉里。我歸應待烏頭白，"
+      "疑烏報消息，望我歸鄉里。我歸應待烏頭白，慚愧元郎誤歡喜。"
     ],
     "format": {
-      "sentence_count": 7,
-      "sentence_lengths": [5, 5, 5, 5, 5, 5, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [5, 5, 5, 5, 5, 5, 7, 7],
       "uniform_sentence_length": null
     }
   }

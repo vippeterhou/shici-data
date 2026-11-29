@@ -275,20 +275,48 @@ def index_records(
     return index
 
 
+def index_sequences_by_author(
+    records: Iterable[dict[str, Any]],
+    paragraph_field: str,
+    normalize: Callable[[str], str],
+) -> dict[str, list[list[str]]]:
+    sequences: dict[str, list[list[str]]] = defaultdict(list)
+    for record in records:
+        author = normalize(str(record.get("author", "")))
+        sequence = normalized_sequence(
+            record.get(paragraph_field, []),
+            normalize,
+        )
+        if author and sequence:
+            sequences[author].append(sequence)
+    return sequences
+
+
+def overlapping_sequences(
+    sequences: Iterable[list[str]],
+    current: list[str],
+) -> list[list[str]]:
+    current_set = set(current)
+    return [
+        sequence
+        for sequence in sequences
+        if current_set.intersection(sequence)
+    ]
+
+
 def load_split_sequences(
     directory: Path,
     normalize: Callable[[str], str],
-) -> dict[tuple[str, str], list[list[str]]]:
-    sequences: dict[tuple[str, str], list[list[str]]] = defaultdict(list)
+) -> dict[str, list[list[str]]]:
     paths = sorted(directory.glob("poet.tang.*.json"))
     if not paths:
         raise ValueError(f"No poet.tang.*.json files found in {directory}")
-    for path in paths:
-        for record in json.loads(path.read_text(encoding="utf-8")):
-            sequences[record_key(record, normalize)].append(
-                normalized_sequence(record.get("paragraphs", []), normalize)
-            )
-    return sequences
+    records = (
+        record
+        for path in paths
+        for record in json.loads(path.read_text(encoding="utf-8"))
+    )
+    return index_sequences_by_author(records, "paragraphs", normalize)
 
 
 def serialize_records(records: list[dict[str, Any]]) -> str:
@@ -354,7 +382,11 @@ def main() -> None:
         ctext_records = json.loads(ctext_path.read_text(encoding="utf-8"))
         zzu_records = json.loads(zzu_path.read_text(encoding="utf-8"))
         ctext_index = index_records(ctext_records, normalize)
-        zzu_index = index_records(zzu_records, normalize)
+        zzu_sequences = index_sequences_by_author(
+            zzu_records,
+            "content",
+            normalize,
+        )
         file_changed = False
 
         for record in qts_records:
@@ -379,10 +411,12 @@ def main() -> None:
             ):
                 continue
 
-            witness_sequences = [
-                normalized_sequence(match.get("content", []), normalize)
-                for match in zzu_index.get(key, [])
-            ] + split_sequences.get(key, [])
+            author = normalize(str(record.get("author", "")))
+            witness_sequences = overlapping_sequences(
+                zzu_sequences.get(author, [])
+                + split_sequences.get(author, []),
+                current_sequence,
+            )
             if any(
                 witness == complete_sequence
                 for witness in witness_sequences

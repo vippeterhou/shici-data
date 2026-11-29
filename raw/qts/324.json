@@ -424,12 +424,12 @@
     "title": "送李處士歸弋陽山居",
     "author": "權德輿",
     "paragraphs": [
-      "暫來城市意何如，卻憶葛陽溪上居。不憚薄田輸井稅，自將嘉句著州閭。波翻極浦檣竿出，",
+      "暫來城市意何如，卻憶葛陽溪上居。不憚薄田輸井稅，自將嘉句著州閭。波翻極浦檣竿出，霜落秋郊樹影疏。",
       "想到家山無俗侶，逢迎只是坐籃輿。"
     ],
     "format": {
-      "sentence_count": 7,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },
@@ -491,11 +491,11 @@
     "author": "權德輿",
     "paragraphs": [
       "響深澗，思啼猿。闇入蘋洲暖，輕隨柳陌暄。",
-      "澹蕩乍飄雲影，芳菲遍滿花源。寂寞春江別君處，"
+      "澹蕩乍飄雲影，芳菲遍滿花源。寂寞春江別君處，和煙帶雨送征軒。"
     ],
     "format": {
-      "sentence_count": 7,
-      "sentence_lengths": [3, 3, 5, 5, 6, 6, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [3, 3, 5, 5, 6, 6, 7, 7],
       "uniform_sentence_length": null
     }
   },

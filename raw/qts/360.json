@@ -3,12 +3,12 @@
     "title": "白舍人自杭州寄新詩有柳色春藏蘇小家之句因而戲酬兼寄浙東元相公",
     "author": "劉禹錫",
     "paragraphs": [
-      "錢塘山水有奇聲，暫謫仙官領百城。女妓還聞名小小，使君誰許喚卿卿。鼇驚震海風雷起，",
+      "錢塘山水有奇聲，暫謫仙官領百城。女妓還聞名小小，使君誰許喚卿卿。鼇驚震海風雷起，蜃鬥噓天樓閣成。",
       "莫道騷人在三楚，文星今向鬥牛明。"
     ],
     "format": {
-      "sentence_count": 7,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },
@@ -576,12 +576,12 @@
     "title": "和令狐相公送趙常盈鏈師與中貴人同拜嶽及天臺投龍畢卻赴京",
     "author": "劉禹錫",
     "paragraphs": [
-      "銀璫謁者引蜺旌，霞帔仙官到赤城。白鶴迎來天樂動，",
+      "銀璫謁者引蜺旌，霞帔仙官到赤城。白鶴迎來天樂動，金龍擲下海神驚。元君伏奏歸中禁，武帝親齋禮上清。",
       "何事夷門請詩送，梁王文字上聲名。"
     ],
     "format": {
-      "sentence_count": 5,
-      "sentence_lengths": [7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },
@@ -784,12 +784,12 @@
     "title": "吳方之見示獨酌小醉首篇樂天續有酬答皆含戲謔極至風流兩篇之中並蒙見屬輒呈濫吹益美來章",
     "author": "劉禹錫",
     "paragraphs": [
-      "閑門共寂任張羅，靜室同虛養太和。塵世歡娛開意少，",
+      "閑門共寂任張羅，靜室同虛養太和。塵世歡娛開意少，醉鄉風景獨遊多。散金疏傅尋常樂，枕麹劉生取次歌。",
       "計會雪中爭挈榼，鹿裘鶴氅遞相過。"
     ],
     "format": {
-      "sentence_count": 5,
-      "sentence_lengths": [7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },

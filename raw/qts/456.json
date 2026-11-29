@@ -712,12 +712,12 @@
     "title": "吳祕監每有美酒獨酌獨醉但蒙詩報不以飲招輒此戲酬兼呈夢得",
     "author": "白居易",
     "paragraphs": [
-      "蓬山仙客下煙霄，對酒唯吟獨酌謠。不怕道狂揮玉爵，",
+      "蓬山仙客下煙霄，對酒唯吟獨酌謠。不怕道狂揮玉爵，亦曾乘興解金貂。君稱名士誇能飲，我是愚夫肯見招。",
       "賴有伯倫為醉伴，何愁不解傲松喬。"
     ],
     "format": {
-      "sentence_count": 5,
-      "sentence_lengths": [7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },
@@ -738,12 +738,12 @@
     "title": "初冬月夜得皇甫澤州手劄並詩數篇因遣報書偶題長句",
     "author": "白居易",
     "paragraphs": [
-      "清泠玉韻兩三章，落箔銀鉤七八行。心逐報書懸雁足，",
+      "清泠玉韻兩三章，落箔銀鉤七八行。心逐報書懸雁足，夢尋來路繞羊腸。水南地空多明月，山北天寒足早霜。",
       "最恨潑醅新熟酒，迎冬不得共君嘗。"
     ],
     "format": {
-      "sentence_count": 5,
-      "sentence_lengths": [7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },

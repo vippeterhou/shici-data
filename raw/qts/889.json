@@ -31,14 +31,14 @@
     "title": "菩薩蠻",
     "author": "李曄",
     "paragraphs": [
-      "登樓遙望秦宮殿，茫茫只見雙飛燕。渭水一條流，",
+      "登樓遙望秦宮殿，茫茫只見雙飛燕。渭水一條流，千山與萬丘。",
       "遠煙籠碧樹，陌上行人去。安得有英雄，迎歸大內中。",
-      "飄飄且在三峰下，秋風往往堪沾灑。腸斷憶仙宮，",
+      "飄飄且在三峰下，秋風往往堪沾灑。腸斷憶仙宮，朦朧煙霧中。",
       "思夢時時睡，不語長如醉。早晚是歸期，蒼穹知不知。"
     ],
     "format": {
-      "sentence_count": 14,
-      "sentence_lengths": [7, 7, 5, 5, 5, 5, 5, 7, 7, 5, 5, 5, 5, 5],
+      "sentence_count": 16,
+      "sentence_lengths": [7, 7, 5, 5, 5, 5, 5, 5, 7, 7, 5, 5, 5, 5, 5, 5],
       "uniform_sentence_length": null
     }
   },
@@ -58,11 +58,11 @@
     "title": "如夢令",
     "author": "李存勖",
     "paragraphs": [
-      "曾宴桃源深洞，一曲清歌舞鳳。長記別伊時，"
+      "曾宴桃源深洞，一曲清歌舞鳳。長記別伊時，和淚出門相送。如夢，如夢，殘月落花煙重。"
     ],
     "format": {
-      "sentence_count": 3,
-      "sentence_lengths": [6, 6, 5],
+      "sentence_count": 7,
+      "sentence_lengths": [6, 6, 5, 6, 2, 2, 6],
       "uniform_sentence_length": null
     }
   },
@@ -111,27 +111,27 @@
     "title": "攤破浣溪沙",
     "author": "李璟",
     "paragraphs": [
-      "菡萏香銷翠葉殘，西風愁起綠波間。還與韶光共憔悴，",
-      "細雨夢回雞塞遠，小樓吹徹玉笙寒。多少淚珠何限恨，",
-      "手卷真珠上玉鉤，依前春恨鎖重樓。風裏落花誰是主，",
-      "青鳥不傳雲外信，丁香空結雨中愁。回首淥波三峽暮，"
+      "菡萏香銷翠葉殘，西風愁起綠波間。還與韶光共憔悴，不堪看。",
+      "細雨夢回雞塞遠，小樓吹徹玉笙寒。多少淚珠何限恨，倚闌幹。",
+      "手卷真珠上玉鉤，依前春恨鎖重樓。風裏落花誰是主，思悠悠。",
+      "青鳥不傳雲外信，丁香空結雨中愁。回首淥波三峽暮，接天流。"
     ],
     "format": {
-      "sentence_count": 12,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7, 7],
-      "uniform_sentence_length": 7
+      "sentence_count": 16,
+      "sentence_lengths": [7, 7, 7, 3, 7, 7, 7, 3, 7, 7, 7, 3, 7, 7, 7, 3],
+      "uniform_sentence_length": null
     }
   },
   {
     "title": "漁父",
     "author": "李煜",
     "paragraphs": [
-      "浪花有意千里雪，桃花無言一隊春。一壺酒，一竿身，",
-      "一棹春風一葉舟，一綸繭縷一輕鉤。花滿渚，酒滿甌，"
+      "浪花有意千里雪，桃花無言一隊春。一壺酒，一竿身，快活如儂有幾人。",
+      "一棹春風一葉舟，一綸繭縷一輕鉤。花滿渚，酒滿甌，萬頃波中得自由。"
     ],
     "format": {
-      "sentence_count": 8,
-      "sentence_lengths": [7, 7, 3, 3, 7, 7, 3, 3],
+      "sentence_count": 10,
+      "sentence_lengths": [7, 7, 3, 3, 7, 7, 7, 3, 3, 7],
       "uniform_sentence_length": null
     }
   },
@@ -156,12 +156,12 @@
     "title": "搗練子",
     "author": "李煜",
     "paragraphs": [
-      "深院靜，小庭空，斷續寒砧斷續風。無奈夜長人不寐，",
-      "雲鬢亂，晚妝殘，帶恨眉兒遠岫攢。斜托香腮春筍懶，"
+      "深院靜，小庭空，斷續寒砧斷續風。無奈夜長人不寐，數聲和月到簾櫳。",
+      "雲鬢亂，晚妝殘，帶恨眉兒遠岫攢。斜托香腮春筍懶，為誰和淚倚闌幹。"
     ],
     "format": {
-      "sentence_count": 8,
-      "sentence_lengths": [3, 3, 7, 7, 3, 3, 7, 7],
+      "sentence_count": 10,
+      "sentence_lengths": [3, 3, 7, 7, 7, 3, 3, 7, 7, 7],
       "uniform_sentence_length": null
     }
   },
@@ -249,11 +249,11 @@
     "author": "李煜",
     "paragraphs": [
       "別來春半，觸目愁腸斷。砌下落梅如雪亂，拂了一身還滿。",
-      "雁來音信無憑，路遙歸夢難成。離恨卻如春草，"
+      "雁來音信無憑，路遙歸夢難成。離恨卻如春草，更行更遠還生。"
     ],
     "format": {
-      "sentence_count": 7,
-      "sentence_lengths": [4, 5, 7, 6, 6, 6, 6],
+      "sentence_count": 8,
+      "sentence_lengths": [4, 5, 7, 6, 6, 6, 6, 6],
       "uniform_sentence_length": null
     }
   },
@@ -261,12 +261,12 @@
     "title": "喜遷鶯",
     "author": "李煜",
     "paragraphs": [
-      "曉月墜，宿雲微，無語枕頻欹。夢回芳草思依依，",
-      "啼鶯散，餘花亂，寂寞畫堂深院。片紅休掃盡從伊，"
+      "曉月墜，宿雲微，無語枕頻欹。夢回芳草思依依，天遠雁聲稀。",
+      "啼鶯散，餘花亂，寂寞畫堂深院。片紅休掃盡從伊，留待舞人歸。"
     ],
     "format": {
-      "sentence_count": 8,
-      "sentence_lengths": [3, 3, 5, 7, 3, 3, 6, 7],
+      "sentence_count": 10,
+      "sentence_lengths": [3, 3, 5, 7, 5, 3, 3, 6, 7, 5],
       "uniform_sentence_length": null
     }
   },
@@ -274,12 +274,12 @@
     "title": "阮郎歸",
     "author": "李煜",
     "paragraphs": [
-      "東風吹水日銜山，春來長是閑。落花狼藉酒闌珊，",
-      "春睡覺，晚妝殘，無人整翠鬟。留連光景惜朱顏，"
+      "東風吹水日銜山，春來長是閑。落花狼藉酒闌珊，笙歌醉夢間。",
+      "春睡覺，晚妝殘，無人整翠鬟。留連光景惜朱顏，黃昏獨倚闌。"
     ],
     "format": {
-      "sentence_count": 7,
-      "sentence_lengths": [7, 5, 7, 3, 3, 5, 7],
+      "sentence_count": 9,
+      "sentence_lengths": [7, 5, 7, 5, 3, 3, 5, 7, 5],
       "uniform_sentence_length": null
     }
   },
@@ -287,12 +287,12 @@
     "title": "錦堂春",
     "author": "李煜",
     "paragraphs": [
-      "昨夜風兼雨，簾幃颯颯秋聲。燭殘漏滴頻欹枕，",
-      "世事漫隨流水，算來一夢浮生。醉鄉路穩宜頻到，"
+      "昨夜風兼雨，簾幃颯颯秋聲。燭殘漏滴頻欹枕，起坐不能平。",
+      "世事漫隨流水，算來一夢浮生。醉鄉路穩宜頻到，此外不堪行。"
     ],
     "format": {
-      "sentence_count": 6,
-      "sentence_lengths": [5, 6, 7, 6, 6, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [5, 6, 7, 5, 6, 6, 7, 5],
       "uniform_sentence_length": null
     }
   },
@@ -345,12 +345,12 @@
     "title": "木蘭花",
     "author": "李煜",
     "paragraphs": [
-      "曉妝初了明肌雪，春殿嬪娥魚貫列。鳳簫聲斷水雲閑，",
-      "臨風誰更飄香屑，醉拍闌幹情未切。歸時休放燭花紅，"
+      "曉妝初了明肌雪，春殿嬪娥魚貫列。鳳簫聲斷水雲閑，重按霓裳歌遍徹。",
+      "臨風誰更飄香屑，醉拍闌幹情未切。歸時休放燭花紅，待蹋馬蹄清夜月。"
     ],
     "format": {
-      "sentence_count": 6,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },
@@ -418,12 +418,12 @@
     "title": "破陣子",
     "author": "李煜",
     "paragraphs": [
-      "四十年來家國，三千里地山河。鳳闕龍樓連霄漢，",
-      "一旦歸為臣虜，沈腰潘鬢銷磨。最是蒼黃辭廟日，"
+      "四十年來家國，三千里地山河。鳳闕龍樓連霄漢，玉樹瓊枝作煙蘿，幾曾識干戈。。",
+      "一旦歸為臣虜，沈腰潘鬢銷磨。最是蒼黃辭廟日，教坊獨奏別離歌，垂淚對宮娥。"
     ],
     "format": {
-      "sentence_count": 6,
-      "sentence_lengths": [6, 6, 7, 6, 6, 7],
+      "sentence_count": 10,
+      "sentence_lengths": [6, 6, 7, 7, 5, 6, 6, 7, 7, 5],
       "uniform_sentence_length": null
     }
   },

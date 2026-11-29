@@ -439,12 +439,12 @@
     "title": "錢湖州以箬下酒李蘇州以五酘酒相次寄到無因同飲聊詠所懷",
     "author": "白居易",
     "paragraphs": [
-      "勞將箬下忘憂物，寄與江城愛酒翁。鐺腳三州何處會，",
+      "勞將箬下忘憂物，寄與江城愛酒翁。鐺腳三州何處會，甕頭一醆幾時同。傾如竹葉盈樽綠，飲作桃花上面紅。",
       "莫怪殷勤醉相憶，曾陪西省與南宮。"
     ],
     "format": {
-      "sentence_count": 5,
-      "sentence_lengths": [7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },

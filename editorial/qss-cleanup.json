@@ -188,6 +188,22 @@
   ],
   "paragraph_repairs": [
     {
+      "source_file": "020000.json",
+      "source_index": 174,
+      "paragraph_index": 0,
+      "source_value": "收藏在天府。",
+      "value": "安得同寶鎮，收藏在天府。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0040.json"]
+    },
+    {
+      "source_file": "030000.json",
+      "source_index": 990,
+      "paragraph_index": 0,
+      "source_value": "還家聊去植芳籬。",
+      "value": "佐幕暫來光右席，還家聊去植芳籬。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0158.json"]
+    },
+    {
       "source_file": "026000.json",
       "source_index": 277,
       "paragraph_index": 1,

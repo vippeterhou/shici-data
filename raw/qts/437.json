@@ -391,12 +391,12 @@
     "title": "八月十五日夜聞崔大員外翰林獨直對酒玩月因懷禁中清景偶題是詩",
     "author": "白居易",
     "paragraphs": [
-      "秋月高懸空碧外，仙郎靜玩禁闈間。歲中唯有今宵好，海內無如此地閑。清光深到九門關。",
+      "秋月高懸空碧外，仙郎靜玩禁闈間。歲中唯有今宵好，海內無如此地閑。皓色分明雙闕榜，清光深到九門關。",
       "遙聞獨醉還惆悵，不見金波照玉山。"
     ],
     "format": {
-      "sentence_count": 7,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },
@@ -811,12 +811,12 @@
     "title": "答謝家最小偏憐女",
     "author": "白居易",
     "paragraphs": [
-      "嫁得梁鴻六七年，耽書愛酒日高眠。雨荒春圃唯生草，",
+      "嫁得梁鴻六七年，耽書愛酒日高眠。雨荒春圃唯生草，雪壓朝廚未有煙。身病憂來緣女少，家貧忘卻為夫賢。",
       "誰知厚俸今無分，枉向秋風吹紙錢。"
     ],
     "format": {
-      "sentence_count": 5,
-      "sentence_lengths": [7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },

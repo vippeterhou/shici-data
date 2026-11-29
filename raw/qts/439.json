@@ -838,12 +838,12 @@
     "title": "石榴樹",
     "author": "白居易",
     "paragraphs": [
-      "可憐顏色好陰涼，葉翦紅箋花撲霜。傘蓋低垂金翡翠，",
+      "可憐顏色好陰涼，葉翦紅箋花撲霜。傘蓋低垂金翡翠，熏籠亂搭繡衣裳。春芽細炷千燈焰，夏蕊濃焚百和香。",
       "見說上林無此樹，只教桃柳占年芳。"
     ],
     "format": {
-      "sentence_count": 5,
-      "sentence_lengths": [7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },

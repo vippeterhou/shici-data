@@ -1,8 +1,10 @@
 from scripts.repair_qts_omissions import (
     aligned_chunks,
     corroborated_missing_positions,
+    index_sequences_by_author,
     longest_common_subsequence_positions,
     merge_paragraphs,
+    overlapping_sequences,
     serialize_records,
     subsequence_positions,
 )
@@ -61,6 +63,31 @@ def test_rejects_witness_without_surviving_sentence_anchor() -> None:
         ["甲", "乙", "丙"],
         [["乙", "丙"]],
     ) == set()
+
+
+def test_finds_witness_by_author_and_text_when_title_differs() -> None:
+    normalize = lambda value: value.replace("，", "").replace("。", "")
+    witnesses = index_sequences_by_author(
+        [
+            {
+                "title": "縮略題名",
+                "author": "作者",
+                "content": ["甲，乙。丙，丁。"],
+            },
+            {
+                "title": "另一首",
+                "author": "作者",
+                "content": ["戊，己。"],
+            },
+        ],
+        "content",
+        normalize,
+    )
+
+    assert overlapping_sequences(
+        witnesses["作者"],
+        ["甲", "丙", "丁"],
+    ) == [["甲", "乙", "丙", "丁"]]
 
 
 def test_attaches_punctuation_only_fragments_to_existing_sentence() -> None:

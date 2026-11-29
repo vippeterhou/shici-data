@@ -589,12 +589,12 @@
     "title": "長安月夜與友人話故山",
     "author": "趙嘏",
     "paragraphs": [
-      "宅邊秋水浸苔磯，日日持竿去不歸。楊柳風多潮未落，蒹葭霜冷雁初飛。重嘶匹馬吟紅葉，",
+      "宅邊秋水浸苔磯，日日持竿去不歸。楊柳風多潮未落，蒹葭霜冷雁初飛。重嘶匹馬吟紅葉，卻聽疏鐘憶翠微。",
       "今夜秦城滿樓月，故人相見一沾衣。"
     ],
     "format": {
-      "sentence_count": 7,
-      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },
@@ -1018,12 +1018,12 @@
     "title": "花園即事呈常",
     "author": "趙嘏",
     "paragraphs": [
-      "煙暖池塘柳覆台，百花園裏看花來。燒衣焰席三千樹，",
+      "煙暖池塘柳覆台，百花園裏看花來。燒衣焰席三千樹，破鼻醒愁一萬杯。不肯為歌隨拍落，卻因令舞帶香回。",
       "山公仰爾延賓客，好傍春風次第開。"
     ],
     "format": {
-      "sentence_count": 5,
-      "sentence_lengths": [7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },
@@ -1369,12 +1369,12 @@
     "title": "回於道中寄舒州李玨相公",
     "author": "趙嘏",
     "paragraphs": [
-      "都無鄙吝隔塵埃，昨日丘門避席來。靜語乍臨清廟瑟，",
+      "都無鄙吝隔塵埃，昨日丘門避席來。靜語乍臨清廟瑟，披風如在九層台。幾煩命妓浮溪棹，再許論詩注酒杯。",
       "從此微塵知感戀，七真臺上望三台。"
     ],
     "format": {
-      "sentence_count": 5,
-      "sentence_lengths": [7, 7, 7, 7, 7],
+      "sentence_count": 8,
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
       "uniform_sentence_length": 7
     }
   },
