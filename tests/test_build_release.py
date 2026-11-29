@@ -200,6 +200,117 @@ def test_qss_split_boundaries_retain_complete_couplets(
 
 
 @pytest.mark.parametrize(
+    ("source_name", "title", "expected_paragraphs", "sentence_lengths"),
+    [
+        (
+            "002000.json",
+            "留別博州推官楊丹",
+            ["我欲爲君操峻節、研清詞，古來賢聖同驅馳。"],
+            [5, 5, 7, 7, 7, 7, 7, 7, 10, 7, 7, 7, 5, 5, 5, 5],
+        ),
+        (
+            "015000.json",
+            "得陳天常屯田斑筇竹二枚",
+            ["春露洒更鮮，殷痕侵粉綠。"],
+            [5] * 30,
+        ),
+        (
+            "039000.json",
+            "海州觀放鶻搏兔不中而飛去",
+            ["豈非求者乖，矯翮成遠聘。", "未能謝榛莽，那用遽悼悻。"],
+            [5] * 12,
+        ),
+        (
+            "039000.json",
+            "無衣一首招黄任道歸",
+            ["爾我目矣，何爲而眊。聰亦云聽，曾莫有告。"],
+            [
+                4, 4, 4, 4, 4, 4, 4, 5, 4, 4, 4, 4, 5, 4, 5, 5, 6, 4, 5,
+                5, 4, 4, 4, 4, 4, 5, 4, 5, 5, 5, 4, 4, 4, 4, 4, 4, 4, 4,
+            ],
+        ),
+        (
+            "045000.json",
+            "五禽言五首  其五",
+            ["姑惡，姑惡。姑不惡，妾命薄。"],
+            [2, 2, 3, 3, 12, 9],
+        ),
+        (
+            "079000.json",
+            "同雲叟道人季西弟宿祈澤寺晨起示以此詩",
+            ["霜風滿招提，出望青煙岑。", "從君行逾年，壯我方外吟。"],
+            [5] * 18,
+        ),
+        (
+            "119000.json",
+            "臘日與同官小集八陣臺觀武侯新祠",
+            ["青眼共看官舍柳，白頭相對雪天峯。", "虎符願逐桃符換，萬里歸心一片濃。"],
+            [7] * 8,
+        ),
+        (
+            "129000.json",
+            "長歌行",
+            [
+                "燕燕尾涎涎，横穿乞巧樓，低入吹笙院。鴨鴨觜唼唼，朝浮杜若洲，暮宿蘆花夾。",
+                "嗟爾自適天地間，將儔命侶意甚閑。我今獨何爲，一笑乃爾慳。",
+                "世上悲歡亦偶然，何時爛醉錦江邊。人歸華表三千歲，春入箜篌十四弦。",
+            ],
+            [5, 5, 5, 5, 5, 5, 7, 7, 5, 5, 7, 7, 7, 7],
+        ),
+        (
+            "182000.json",
+            "風雨無憀中覽鏡有感作小詩未有斷句適兩姪孫携詩卷來",
+            ["崚嶒忍饑面，蹭蹬苦吟身。"],
+            [5] * 8,
+        ),
+    ],
+)
+def test_qss_unusual_sentence_lengths_retain_witnessed_boundaries(
+    source_name: str,
+    title: str,
+    expected_paragraphs: list[str],
+    sentence_lengths: list[int],
+) -> None:
+    poem = next(
+        record
+        for record in normalized_records(
+            Corpus("qss", release.RAW_DIRECTORY / "qss" / source_name)
+        )
+        if record["title"] == title
+    )
+
+    for paragraph in expected_paragraphs:
+        assert paragraph in poem["paragraphs"]
+    assert poem["format"]["sentence_lengths"] == sentence_lengths
+
+
+@pytest.mark.parametrize(
+    ("source_name", "title", "artifact"),
+    [
+        ("001000.json", "句  其三", "ff。"),
+        ("023000.json", "句  其一六", "f。"),
+        ("036000.json", "偈八首  其五", "”。"),
+        ("037000.json", "贈子瞻  其一", "”。"),
+        ("044000.json", "送筍芍藥與公擇二首  其一", "”。"),
+    ],
+)
+def test_qss_poems_exclude_trailing_source_artifacts(
+    source_name: str,
+    title: str,
+    artifact: str,
+) -> None:
+    poem = next(
+        record
+        for record in normalized_records(
+            Corpus("qss", release.RAW_DIRECTORY / "qss" / source_name)
+        )
+        if record["title"] == title
+    )
+
+    assert artifact not in poem["paragraphs"]
+
+
+@pytest.mark.parametrize(
     ("source_name", "title", "expected_text", "sentence_count"),
     [
         (

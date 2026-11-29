@@ -188,6 +188,94 @@
   ],
   "paragraph_repairs": [
     {
+      "source_file": "002000.json",
+      "source_index": 335,
+      "paragraph_index": 4,
+      "source_value": "我欲爲君操峻節，研清詞，古來賢聖同驅馳。",
+      "value": "我欲爲君操峻節、研清詞，古來賢聖同驅馳。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0043.json"]
+    },
+    {
+      "source_file": "015000.json",
+      "source_index": 510,
+      "paragraph_index": 3,
+      "source_value": "春露洒更鮮殷痕侵粉綠。",
+      "value": "春露洒更鮮，殷痕侵粉綠。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0032.json"]
+    },
+    {
+      "source_file": "039000.json",
+      "source_index": 140,
+      "paragraph_index": 3,
+      "source_value": "豈非求者乖，矯翮成遠聘、未能謝榛莽，那用遽悼悻。",
+      "value": ["豈非求者乖，矯翮成遠聘。", "未能謝榛莽，那用遽悼悻。"],
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0036.json"]
+    },
+    {
+      "source_file": "039000.json",
+      "source_index": 448,
+      "paragraph_index": 10,
+      "source_value": "爾我目矣，何爲而眊聰亦云聽，曾莫有告。",
+      "value": "爾我目矣，何爲而眊。聰亦云聽，曾莫有告。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0151.json"]
+    },
+    {
+      "source_file": "045000.json",
+      "source_index": 196,
+      "paragraph_index": 0,
+      "source_value": "姑惡姑惡，姑不惡，妾命薄。",
+      "value": "姑惡，姑惡。姑不惡，妾命薄。",
+      "evidence": [
+        "https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0026.json",
+        "https://zh-hant.meirishici.com/poetry/z4mc"
+      ]
+    },
+    {
+      "source_file": "079000.json",
+      "source_index": 505,
+      "paragraph_index": 5,
+      "source_value": "霜風滿招提，出望青煙岑從君行逾年，壯我方外吟。",
+      "value": ["霜風滿招提，出望青煙岑。", "從君行逾年，壯我方外吟。"],
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0110.json"]
+    },
+    {
+      "source_file": "119000.json",
+      "source_index": 600,
+      "paragraph_index": 2,
+      "source_value": ["青眼共看官舍柳，白頭相對雪天峯虎。", "符願逐桃符換，萬里歸心一片濃。"],
+      "value": ["青眼共看官舍柳，白頭相對雪天峯。", "虎符願逐桃符換，萬里歸心一片濃。"],
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0117.json"]
+    },
+    {
+      "source_file": "129000.json",
+      "source_index": 46,
+      "paragraph_index": 0,
+      "source_value": [
+        "燕燕尾涎涎，横穿乞巧樓。",
+        "低入吹笙院，鴨鴨觜唼唼。",
+        "朝浮杜若洲，暮宿蘆花夾。",
+        "嗟爾自適天，地間將儔命。",
+        "侶意甚閑我，今獨何爲一。",
+        "笑乃爾慳世，上悲歡亦偶。",
+        "然何時爛醉，錦江邊人歸。",
+        "華表三千歲，春入箜篌十四弦。"
+      ],
+      "value": [
+        "燕燕尾涎涎，横穿乞巧樓，低入吹笙院。鴨鴨觜唼唼，朝浮杜若洲，暮宿蘆花夾。",
+        "嗟爾自適天地間，將儔命侶意甚閑。我今獨何爲，一笑乃爾慳。",
+        "世上悲歡亦偶然，何時爛醉錦江邊。人歸華表三千歲，春入箜篌十四弦。"
+      ],
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0012.json"]
+    },
+    {
+      "source_file": "182000.json",
+      "source_index": 583,
+      "paragraph_index": 1,
+      "source_value": "崚嶒:忍饑面，蹭蹬苦吟身。",
+      "value": "崚嶒忍饑面，蹭蹬苦吟身。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0098.json"]
+    },
+    {
       "source_file": "020000.json",
       "source_index": 174,
       "paragraph_index": 0,
@@ -464,6 +552,45 @@
     }
   ],
   "paragraph_removals": [
+    {
+      "source_file": "001000.json",
+      "source_index": 67,
+      "paragraph_index": 1,
+      "source_value": "ff。",
+      "evidence": ["https://www.chagushici.com/shici/92271"],
+      "reason": "Remove a trailing Latin-letter source artifact after the complete couplet."
+    },
+    {
+      "source_file": "023000.json",
+      "source_index": 842,
+      "paragraph_index": 1,
+      "source_value": "f。",
+      "evidence": ["https://www.hancibao.com/shici/j143353556.html"],
+      "reason": "Remove a trailing Latin-letter source artifact after the complete couplet."
+    },
+    {
+      "source_file": "036000.json",
+      "source_index": 161,
+      "paragraph_index": 3,
+      "source_value": "”。",
+      "evidence": ["https://www.arteducation.com.tw/shiwenv_593a7016461f.html"],
+      "reason": "Remove a standalone closing-quote artifact after the complete poem."
+    },
+    {
+      "source_file": "037000.json",
+      "source_index": 123,
+      "paragraph_index": 5,
+      "source_value": "”。",
+      "reason": "Remove a standalone closing-quote artifact after the preceding full stop."
+    },
+    {
+      "source_file": "044000.json",
+      "source_index": 981,
+      "paragraph_index": 6,
+      "source_value": "”。",
+      "evidence": ["https://github.com/snowtraces/poetry-source/blob/815fd2d12d231a1ad47dfe422e942e069264b2a2/source/%E8%AF%97/%E5%AE%8B/poetry.%E5%AE%8B.0026.json"],
+      "reason": "Remove a standalone closing-quote artifact after the complete poem."
+    },
     {
       "source_file": "123000.json",
       "source_index": 801,

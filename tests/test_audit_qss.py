@@ -223,6 +223,68 @@ def test_applies_qss_paragraph_repairs() -> None:
     assert records["000000.json"][0]["paragraphs"] == ["天地玄黃。"]
 
 
+def test_applies_qss_paragraph_split_repairs() -> None:
+    records = {
+        "000000.json": [
+            {
+                "title": "合併詩句",
+                "author": "作者",
+                "paragraphs": ["天地玄黃。宇宙洪荒。"],
+                "_source_index": 0,
+            }
+        ]
+    }
+
+    apply_paragraph_repairs(
+        records,
+        [
+            {
+                "source_file": "000000.json",
+                "source_index": 0,
+                "paragraph_index": 0,
+                "source_value": "天地玄黃。宇宙洪荒。",
+                "value": ["天地玄黃。", "宇宙洪荒。"],
+            }
+        ],
+    )
+
+    assert records["000000.json"][0]["paragraphs"] == [
+        "天地玄黃。",
+        "宇宙洪荒。",
+    ]
+
+
+def test_applies_qss_multi_paragraph_repairs() -> None:
+    records = {
+        "000000.json": [
+            {
+                "title": "錯簡",
+                "author": "作者",
+                "paragraphs": ["天地玄，黃宇宙。", "洪荒日，月盈昃。"],
+                "_source_index": 0,
+            }
+        ]
+    }
+
+    apply_paragraph_repairs(
+        records,
+        [
+            {
+                "source_file": "000000.json",
+                "source_index": 0,
+                "paragraph_index": 0,
+                "source_value": ["天地玄，黃宇宙。", "洪荒日，月盈昃。"],
+                "value": ["天地玄黃，宇宙洪荒。", "日月盈昃。"],
+            }
+        ],
+    )
+
+    assert records["000000.json"][0]["paragraphs"] == [
+        "天地玄黃，宇宙洪荒。",
+        "日月盈昃。",
+    ]
+
+
 def test_rejects_qss_paragraph_repair_source_drift() -> None:
     records = {
         "000000.json": [

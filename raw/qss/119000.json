@@ -8825,13 +8825,13 @@
     "paragraphs": [
       "伏幾何時臘又逢，天涯尊酒記游從。",
       "未於山下祠黄石，且向江濆謁卧龍。",
-      "青眼共看官舍柳，白頭相對雪天峯虎。",
-      "符願逐桃符換，萬里歸心一片濃。"
+      "青眼共看官舍柳，白頭相對雪天峯。",
+      "虎符願逐桃符換，萬里歸心一片濃。"
     ],
     "format": {
       "sentence_count": 8,
-      "sentence_lengths": [7, 7, 7, 7, 7, 8, 6, 7],
-      "uniform_sentence_length": null
+      "sentence_lengths": [7, 7, 7, 7, 7, 7, 7, 7],
+      "uniform_sentence_length": 7
     }
   },
   {

@@ -3497,12 +3497,12 @@
     "title": "五禽言五首  其五",
     "author": "蘇軾",
     "paragraphs": [
-      "姑惡姑惡，姑不惡，妾命薄。",
+      "姑惡，姑惡。姑不惡，妾命薄。",
       "君不見東海孝婦死作三年乾，不如廣漢龐姑去却還。"
     ],
     "format": {
-      "sentence_count": 5,
-      "sentence_lengths": [4, 3, 3, 12, 9],
+      "sentence_count": 6,
+      "sentence_lengths": [2, 2, 3, 3, 12, 9],
       "uniform_sentence_length": null
     }
   },

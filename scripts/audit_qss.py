@@ -191,16 +191,30 @@ def apply_paragraph_repairs(
         paragraph_index = change.get("paragraph_index")
         source_value = change.get("source_value")
         value = change.get("value")
+        source_paragraphs = (
+            [source_value] if isinstance(source_value, str) else source_value
+        )
+        replacement = [value] if isinstance(value, str) else value
         if (
             not isinstance(paragraph_index, int)
             or paragraph_index < 0
-            or paragraph_index >= len(record["paragraphs"])
-            or not isinstance(source_value, str)
-            or not isinstance(value, str)
-            or record["paragraphs"][paragraph_index] != source_value
+            or not isinstance(source_paragraphs, list)
+            or not source_paragraphs
+            or not all(
+                isinstance(paragraph, str) for paragraph in source_paragraphs
+            )
+            or not isinstance(replacement, list)
+            or not replacement
+            or not all(isinstance(paragraph, str) for paragraph in replacement)
+            or record["paragraphs"][
+                paragraph_index : paragraph_index + len(source_paragraphs)
+            ]
+            != source_paragraphs
         ):
             raise ValueError("QSS paragraph repair mismatch")
-        record["paragraphs"][paragraph_index] = value
+        record["paragraphs"][
+            paragraph_index : paragraph_index + len(source_paragraphs)
+        ] = replacement
 
 
 def apply_metadata_repairs(
