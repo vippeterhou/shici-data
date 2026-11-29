@@ -55,8 +55,8 @@
       "sha256": "0212033203729e7fcfced71321ee0c7ee249e5dec1a82ce42ff3f12813ce4a12"
     }
   },
-  "generated_at": "2026-11-29T15:56:26.829079+00:00",
+  "generated_at": "2026-11-29T16:06:06.775090+00:00",
   "schema_version": 5,
   "total_poems": 325104,
-  "version": "v3.3.0"
+  "version": "v3.3.1"
 }
